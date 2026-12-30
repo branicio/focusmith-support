@@ -25,8 +25,10 @@
     // unavailable — and so a copied link carries the language with it.
     var pageLinks = Array.prototype.slice.call(document.querySelectorAll("a[href]"))
       .filter(function (a) {
-        return /^[\w-]+\.html(#.*)?$/.test(a.getAttribute("href") || "");
+        return /^[\w-]+\.html(#.*)?$/.test(a.getAttribute("href") || "") && !a.hasAttribute("data-help");
       });
+    // The way to the help questions, which have an id of their own in each language.
+    var helpLinks = Array.prototype.slice.call(document.querySelectorAll("a[data-help]"));
 
     // Storage gets its own try/catch. A SecurityError here (Safari private browsing,
     // cookies blocked, file://) must cost only persistence — not take down the whole
@@ -63,6 +65,13 @@
     var i18nEls = Array.prototype.slice.call(document.querySelectorAll("[data-i18n-en]"));
     i18nEls.forEach(function (el) { el.dataset.i18nBaseline = el.textContent; });
 
+    // The help, or one of its answers (#help-de, #blocked-fr): it brings its language with it.
+    function target() {
+      var id = (location.hash || "").replace("#", "");
+      var el = id && document.getElementById(id);
+      return el && !el.hasAttribute("data-lang") ? el : null;
+    }
+
     // Order matters. An explicit fragment wins so a shared or app-supplied link always
     // shows the language it names, even if this browser previously chose another. A
     // remembered choice then beats the browser's own language, because a reader who
@@ -70,6 +79,8 @@
     function pick() {
       var h = (location.hash || "").replace("#", "").toLowerCase();
       if (HASH[h]) return HASH[h];
+      var panel = target() && target().closest("[data-lang]");
+      if (panel) return panel.dataset.lang;
       var stored = readStored();
       if (stored && FRAG[stored]) return stored;
       var n = (navigator.language || "en").toLowerCase();
@@ -107,6 +118,7 @@
         // still yield exactly one active panel: only the first match wins.
         var on = !activated && s.dataset.lang === lang;
         if (on) activated = true;
+        if (on && s.dataset.title) document.title = s.dataset.title;
         s.toggleAttribute("data-lang-active", on);
         if (on) s.removeAttribute("aria-hidden");
         else s.setAttribute("aria-hidden", "true");
@@ -132,6 +144,7 @@
       pageLinks.forEach(function (a) {
         a.setAttribute("href", (a.getAttribute("href") || "").split("#")[0] + frag);
       });
+      helpLinks.forEach(function (a) { a.setAttribute("href", "index.html#help-" + lang); });
 
       if (updateHash) {
         writeStored(lang);
@@ -153,8 +166,51 @@
       });
     });
 
-    apply(pick(), false);
-    window.addEventListener("hashchange", function () { apply(pick(), false); });
+    // The browser looked for the fragment while its language was still hidden, so go there again.
+    function arrive() {
+      apply(pick(), false);
+      var el = target();
+      if (!el) return;
+      if (el.tagName === "DETAILS") el.open = true;
+      el.scrollIntoView();
+    }
+    arrive();
+    window.addEventListener("hashchange", arrive);
+
+    // ---- the window (home page) ----------------------------------------------------
+    // It opens with four panes lit and a fifth lighting up. Each tap lights the next one, as a day
+    // does in the app, and after the seventh there is a letter. The six languages share one window.
+    var scenes = Array.prototype.slice.call(document.querySelectorAll("[data-window]"));
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var lit = still ? 5 : 4;
+
+    function showWindow(isNew, byHand) {
+      scenes.forEach(function (scene) {
+        var tag = scene.querySelector("p.tag");
+        scene.style.setProperty("--lit", lit);
+        scene.querySelectorAll(".pane").forEach(function (pane, i) { pane.classList.toggle("lit", i < lit); });
+        if (isNew) scene.querySelectorAll(".flash")[lit - 1].classList.add("now");
+        if (byHand) tag.textContent = scene.querySelector(".glass").dataset.days.replace("{n}", lit);
+        tag.hidden = lit === 7;
+        scene.querySelector(".post").hidden = lit < 7;
+      });
+    }
+
+    scenes.forEach(function (scene) {
+      var letter = scene.querySelector("dialog");
+      scene.querySelector(".glass").addEventListener("click", function () {
+        if (lit === 7) { letter.showModal(); return; }
+        lit += 1;
+        showWindow(true, true);
+      });
+      scene.querySelector(".post").addEventListener("click", function () { letter.showModal(); });
+      // A click beside the letter puts it away.
+      letter.addEventListener("click", function (e) { if (e.target === letter) letter.close(); });
+    });
+    if (scenes.length) {
+      showWindow(false, false);
+      if (!still) setTimeout(function () { if (lit === 4) { lit = 5; showWindow(true, false); } }, 1200);
+    }
 
   } catch (err) {
     // Setup did not complete, so withdraw the permission data-js grants the stylesheet

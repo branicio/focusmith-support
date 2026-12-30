@@ -11,7 +11,25 @@ Support website for the [Focusmith](https://apps.apple.com/app/focusmith) app (i
 | **Terms of Use** | https://branicio.github.io/focusmith-support/terms.html |
 | **Impressum / Legal notice** (one section per language, switched by the language bar like the other pages; all stacked without JS) | https://branicio.github.io/focusmith-support/impressum.html |
 
-Fonts (Outfit, Inter) are self-hosted in `fonts/` (`fonts.css` + woff2, OFL in `LICENSES.txt`); no page loads anything from Google.
+Headings are set in Fraunces, the typeface of the app since 3.0, self-hosted in `fonts/` (`fonts.css` + woff2, OFL in `LICENSES.txt`); text uses the system font. No page loads anything from another server.
+
+## How the pages are made
+
+`tools/build.py` writes the site. It expects this repository inside the app repository (`Focusmith/focusmith-support`), because the pictures, the names of the places and the letters come from the app itself.
+
+| Command | What it does |
+|---|---|
+| `python3 tools/build.py assets` | Makes everything in `img/`: the painted workshop, the frosted panes, the thirteen windows, and per language a session, the widgets and a weekly letter, cut from the store captures in `../Screenshots/captures/<language>/`. Says which captures are missing. |
+| `python3 tools/build.py pages` | Writes `index.html` from `tools/home.<language>.json` and the String Catalogs of the app, and gives `privacy.html`, `terms.html` and `impressum.html` the same head, header and footer. |
+| `python3 tools/build.py check` | Looks for links, anchors and pictures that lead nowhere, and for languages with missing text. |
+
+Edit the home page in `tools/home.<language>.json` (all six carry the same keys) or in `home()` in `tools/build.py`, never in `index.html`. The texts of the three legal pages are edited in the pages themselves; everything outside `<main>` there is overwritten by `pages`.
+
+An important change to the Terms goes together with `TermsOfUse.version` in both apps (see `AGENTS.md` there).
+
+## The window on the home page
+
+The workshop is a painted picture, and the seven panes are drawn over it: a frosted copy of each pane covers the painting until the pane is lit. The page opens with four lit, the fifth lights up by itself, and each tap lights the next; after the seventh there is a letter in a `<dialog>`. The six languages share one count. With reduced motion nothing lights up by itself, and without JavaScript the window is simply finished.
 
 ## Languages
 
@@ -31,6 +49,10 @@ language is visible at a time.
 Still one canonical URL per document — App Store Connect takes a single privacy policy
 URL — and the app deep-links a language with a fragment (`privacy.html#portugues`) from
 Settings.
+
+The help on the home page has an anchor in each language (`index.html#help-de`), and so has every
+question (`index.html#blocked-fr`): such a link opens the right language and the answer, which makes
+it handy in a reply to somebody.
 
 The choice survives navigation between pages, by two independent means:
 
@@ -56,9 +78,9 @@ fails partway, withdrawing the stylesheet's permission to hide anything.
 That makes "no language visible" structurally impossible, which matters when the content
 being hidden is a privacy policy.
 
-### Editing
+### Accessibility and shared texts
 
-Pages are generated, not hand-edited. Markup supplies only `data-lang` on each section and
+Markup supplies only `data-lang` on each section and
 `role="tab"` + `data-lang-target` on each control; `site.js` stamps every ARIA attribute
 (`role="tabpanel"`, ids, `aria-controls`, `aria-selected`, `aria-hidden`, roving tabindex)
 at load, so the relationships cannot drift.

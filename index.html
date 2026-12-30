@@ -3,23 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Focusmith — Habit Tracker &amp; App Blocker | Support</title>
-<meta name="description" content="Focusmith support. Build lasting habits with rolling 30-day consistency scores, Fortress Mode focus sessions and app blocking. No ads, no tracking, data stays on device.">
+<title>Focusmith: habit tracker and focus timer</title>
+<meta name="description" content="Focusmith is a habit tracker and focus timer with a view. Every day you do something lights a pane of a round window. No streaks, no ads, no account. Help, privacy and terms.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://branicio.github.io/focusmith-support/">
+<meta property="og:title" content="Focusmith: habit tracker and focus timer">
+<meta property="og:description" content="Focusmith is a habit tracker and focus timer with a view. Every day you do something lights a pane of a round window. No streaks, no ads, no account. Help, privacy and terms.">
+<meta property="og:image" content="https://branicio.github.io/focusmith-support/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="img/workshop.webp" as="image">
 <link rel="icon" href="app-icon.png">
+<link rel="preload" href="fonts/Fraunces-Display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js" defer></script>
 </head>
-<body>
+<body class="home">
 
 <a class="skip-link" href="#top" data-i18n-en="Skip to content" data-i18n-pt="Ir para o conteúdo" data-i18n-es="Ir al contenido" data-i18n-fr="Aller au contenu" data-i18n-it="Vai al contenuto" data-i18n-de="Zum Inhalt springen">Skip to content</a>
 
 <header>
   <div class="nav">
-    <a class="brand" href="index.html"><img src="app-icon.png" alt="Focusmith icon"><b>Focusmith</b></a>
+    <a class="brand" href="index.html"><img src="app-icon.png" width="34" height="34" alt=""><b>Focusmith</b></a>
     <div class="nav-right">
       <nav class="nav-links">
-        <a href="index.html" class="active" data-i18n-en="Home" data-i18n-pt="Início" data-i18n-es="Inicio" data-i18n-fr="Accueil" data-i18n-it="Home" data-i18n-de="Start">Home</a>
+        <a href="index.html" class="active" aria-current="page" data-i18n-en="Home" data-i18n-pt="Início" data-i18n-es="Inicio" data-i18n-fr="Accueil" data-i18n-it="Home" data-i18n-de="Start">Home</a>
+        <a href="index.html#help-en" data-help data-i18n-en="Help" data-i18n-pt="Ajuda" data-i18n-es="Ayuda" data-i18n-fr="Aide" data-i18n-it="Aiuto" data-i18n-de="Hilfe">Help</a>
         <a href="privacy.html" data-i18n-en="Privacy" data-i18n-pt="Privacidade" data-i18n-es="Privacidad" data-i18n-fr="Confidentialité" data-i18n-it="Privacy" data-i18n-de="Datenschutz">Privacy</a>
         <a href="terms.html" data-i18n-en="Terms" data-i18n-pt="Termos" data-i18n-es="Términos" data-i18n-fr="Conditions" data-i18n-it="Termini" data-i18n-de="Nutzungsbedingungen">Terms</a>
       </nav>
@@ -36,850 +46,1083 @@
 </header>
 
 <main>
-<section data-lang="en" id="top" lang="en">
+<section data-lang="en" id="top" lang="en" data-title="Focusmith: habit tracker and focus timer">
 
-<section class="hero">
+<div class="opening">
+  <div class="opening-text">
+    <h1>Every good day lights a pane</h1>
+    <p>Focusmith is a habit tracker and focus timer for iPhone, iPad and Android. Seven panes make a window, each new place brings a letter, and a missed day takes nothing away.</p>
+    <p class="stores"><a class="button" href="https://apps.apple.com/app/focusmith/id6758998919">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.branicio.focusmith">Google Play</a></p>
+    <p><a class="plain" href="#help-en">Help and contact</a></p>
+  </div>
+  <div class="scene" data-window>
+    <div class="stage">
+      <svg viewBox="0 112 1997 970" aria-hidden="true" focusable="false">
+        <defs><clipPath id="en-pane-0"><path d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/></clipPath><clipPath id="en-pane-1"><path d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/></clipPath><clipPath id="en-pane-2"><path d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/></clipPath><clipPath id="en-pane-3"><path d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/></clipPath><clipPath id="en-pane-4"><path d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/></clipPath><clipPath id="en-pane-5"><path d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/></clipPath><clipPath id="en-pane-6"><path d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></clipPath></defs>
+        <image href="img/workshop.webp" width="1997" height="1293"/>
+        <g class="night"><g class="pane" clip-path="url(#en-pane-0)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#en-pane-1)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#en-pane-2)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#en-pane-3)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#en-pane-4)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#en-pane-5)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#en-pane-6)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="leads" fill="none" stroke="#261914" stroke-width="10.0"><circle cx="1363.0" cy="496.8" r="130.9"/><path d="M1428.5 383.4L1518.9 226.9M1494.0 496.8L1674.8 496.8M1428.5 610.2L1518.9 766.8M1297.6 610.2L1207.2 766.8M1232.1 496.8L1051.3 496.8M1297.6 383.4L1207.2 226.9"/></g><path class="flash" d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/><path class="flash" d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/><path class="flash" d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/><path class="flash" d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/><path class="flash" d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/><path class="flash" d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/><path class="flash" d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></g>
+        <rect class="dusk" y="112" width="1997" height="970"/>
+      </svg>
+      <button type="button" class="glass" aria-label="Light the next pane of the window" data-days="{n} of 7 days"></button>
+      <div aria-live="polite">
+        <p class="tag">Tap the window. Each tap is a day.</p>
+        <button type="button" class="tag post" hidden><img src="img/envelope.webp" width="58" height="40" alt=""><span>Seven days. Somebody has written to you.<b>Open the letter</b></span></button>
+      </div>
+    </div>
+    <dialog class="letter" aria-label="The Lighthouse">
+      <img src="img/windows/lighthouse.webp" width="96" height="96" alt="">
+        <p>Dear smith,</p>
+        <p>A lighthouse does one thing. It doesn’t run after the ships, and it doesn’t look at anyone else’s light. It turns, and that is enough to bring people home.</p>
+        <p>Last night I put my lamp out for a minute, to look at yours.</p>
+        <p>The rain hat has stood twenty winters out here. Your flame will stay dry, which I am told is important.</p>
+      <p class="sender">Tomas, the lighthouse keeper</p>
+      <form method="dialog"><button class="button">Close</button></form>
+    </dialog>
+  </div>
+</div>
+
+<div class="band-page">
   <div class="wrap">
-    <img src="app-icon.png" alt="Focusmith" class="hero-icon">
-    <h1>Focusmith</h1>
-    <p class="lede">Forge lasting habits.</p>
-    <p class="sub">Build real consistency with science-backed habit tracking, deep-focus sessions and distraction blocking — without a streak to protect.</p>
-    <div class="chips">
-        <span class="chip">🚫 No ads, ever</span>
-        <span class="chip">📵 No tracking</span>
-        <span class="chip">🔒 Data stays on device</span>
-        <span class="chip">🧪 15 science articles</span>
+    <h2>One small thing a day, and a place to see it</h2>
+    <p class="lead">Most habit apps count streaks, and a broken streak is where people stop. Here a lit pane stays lit. Check off a habit or focus for two minutes, and the day counts.</p>
+    <div class="tour">
+      <figure class="tour-session"><img src="img/en/session.webp" width="440" height="694" loading="lazy" alt="A running session: the time left, an hourglass taking shape on the anvil, and Ember beside it."></figure>
+      <div class="tour-focus">
+        <h3>Focus, and make something</h3>
+        <p>Turn the dial, from 2 minutes to 2 hours. A piece takes shape on the anvil while you work, and three strikes of the hammer finish it. With Premium, Fortress Mode blocks the apps you choose until the session ends.</p>
+      </div>
+      <div class="tour-widgets">
+        <img src="img/en/widgets.webp" width="364" height="362" loading="lazy" alt="Three widgets with the round window, and the habits still open today.">
+        <div>
+          <h3>On your Home Screen</h3>
+          <p>Look at your window without opening the app, and check a habit off right there. A running session shows its time on your Lock Screen.</p>
+        </div>
+      </div>
+    </div>
+    <div class="tour-journal">
+      <div>
+        <h3>A letter about your week</h3>
+        <p>The Journal keeps your days. Every week Ember writes down how long you focused, which habit came most often, and where you came back after a miss.</p>
+        <dl>
+          <div><dt>Ember</dt><dd>Your little fire works beside you and wears what you earn: an acorn cap, a paper boat, a crown of flowers.</dd></div>
+          <div><dt>The science, with its sources</dt><dd>17 short articles on habits, attention and rest, with links to the studies behind them. All of them are free.</dd></div>
+          <div><dt>Private by design</dt><dd>No account, no ads, no trackers. What you enter stays on your device.</dd></div>
+        </dl>
+      </div>
+      <img src="img/en/letter.webp" width="404" height="401" loading="lazy" alt="Ember’s letter about last week in the Journal.">
     </div>
   </div>
-</section>
+</div>
 
-<section>
+<div class="band-night">
   <div class="wrap">
-    <span class="eyebrow">What Focusmith does</span>
-    <h2 class="sec-title">Consistency you can actually keep</h2>
-    <p class="sec-intro">Most habit apps count streaks, and a broken streak is where people quit. Focusmith scores the last 30 days instead — one missed day costs a few points, never everything.</p>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">📊</div>
-          <h3>Consistency, not streaks</h3>
-          <p>A rolling 30-day score that reflects how you're really doing. Miss a day and it dips a little. It never resets to zero.</p>
-        </article>
+    <h2>Thirteen places, thirteen letters</h2>
+    <p class="lead">A finished window shows you a place in the valley, and somebody who lives there writes to you. The first three places are in the free app, the others come with Premium.</p>
+    <ul class="album">
+        <li><img src="img/windows/village.webp" width="160" height="160" loading="lazy" alt=""><b>Hearth Village</b><span>Free</span></li>
+        <li><img src="img/windows/watermill.webp" width="160" height="160" loading="lazy" alt=""><b>The Watermill</b><span>Free</span></li>
+        <li><img src="img/windows/orchard.webp" width="160" height="160" loading="lazy" alt=""><b>The Orchard</b><span>Free</span></li>
+        <li><img src="img/windows/bridge.webp" width="160" height="160" loading="lazy" alt=""><b>The Stone Bridge</b></li>
+        <li><img src="img/windows/forest.webp" width="160" height="160" loading="lazy" alt=""><b>The Pine Forest</b></li>
+        <li><img src="img/windows/pass.webp" width="160" height="160" loading="lazy" alt=""><b>The Mountain Pass</b></li>
+        <li><img src="img/windows/lake.webp" width="160" height="160" loading="lazy" alt=""><b>The Quiet Lake</b></li>
+        <li><img src="img/windows/lighthouse.webp" width="160" height="160" loading="lazy" alt=""><b>The Lighthouse</b></li>
+        <li><img src="img/windows/greenhouse.webp" width="160" height="160" loading="lazy" alt=""><b>The Glass Garden</b></li>
+        <li><img src="img/windows/observatory.webp" width="160" height="160" loading="lazy" alt=""><b>The Star Tower</b></li>
+        <li><img src="img/windows/rooftops.webp" width="160" height="160" loading="lazy" alt=""><b>The Snowy Rooftops</b></li>
+        <li><img src="img/windows/aurora.webp" width="160" height="160" loading="lazy" alt=""><b>The Northern Lights</b></li>
+        <li><img src="img/windows/sunrise.webp" width="160" height="160" loading="lazy" alt=""><b>Sunrise over the Valley</b></li>
+    </ul>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">⏸️</div>
-          <h3>Pause days</h3>
-          <p>Sick, travelling, or just need a rest? Mark a pause day and it leaves your score entirely — not counted as a miss.</p>
-        </article>
+<div class="band-page">
+  <div class="wrap score">
+    <div>
+      <h2>A score that forgives</h2>
+      <p class="lead">It counts the days you did a habit, out of the days it was planned for, over the last 30. A missed day costs a few points and never everything. Days off for travel, illness or rest are left out, and you can plan them ahead.</p>
+    </div>
+    <ul class="levels">
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="147.0 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Excellent</b><span>90% or more</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="127.4 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Good</b><span>70 to 89%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="94.8 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Building</b><span>50 to 69%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="45.7 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Starting</b><span>0 to 49%</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <h2>The free app is whole</h2>
+    <div class="plans">
+      <div class="plan free">
+        <h3>Free</h3>
+        <ul>
+          <li>3 habits</li>
+          <li>The focus timer, from 2 minutes to 2 hours, with 1 routine</li>
+          <li>All widgets</li>
+          <li>The first 3 places of the valley, with their letters</li>
+          <li>The Hearth &amp; Home workshop with its 6 pieces</li>
+          <li>This week and last week in the Journal</li>
+          <li>All 17 articles</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <ul>
+          <li>As many habits and routines as you like</li>
+          <li>App blocking while you focus</li>
+          <li>All 13 places and their letters</li>
+          <li>4 workshops with 24 pieces</li>
+          <li>Every flame, sound and outfit</li>
+          <li>Your whole history, with trends and patterns</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Premium is a subscription, by the month or by the year, with a 7-day free trial for eligible new subscribers. The app shows the price before you buy.</p>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">🛡️</div>
-          <h3>Fortress Mode</h3>
-          <p>Focus sessions from 15 to 120 minutes with optional app blocking. It removes the temptation instead of asking you to resist it.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔨</div>
-          <h3>The Forge</h3>
-          <p>New in 2.0. Your focus sessions forge relics for your workshop, and Ember, a small flame companion, works at the anvil beside you. Completed habits earn Sparks.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">⚡</div>
-          <h3>2-Minute Spark</h3>
-          <p>Hard to begin? Start with two minutes. When they are up, Focusmith offers to carry on into a full session.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔥</div>
-          <h3>Heat map & insights</h3>
-          <p>Six months of progress at a glance, consistency trends, focus hours and habit rankings.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">📖</div>
-          <h3>Learn the science</h3>
-          <p>15 articles on habit formation, attention and self-regulation — with their original scientific references.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🎁</div>
-          <h3>Free to start</h3>
-          <p>From 2.0, three habits, the focus timer, the starter workshop and all 15 articles are free. Premium adds unlimited habits, app blocking, every realm and the detailed charts, with a 7-day free trial for eligible new subscribers.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔐</div>
-          <h3>Private by design</h3>
-          <p>No account, no server, no tracking. Everything lives on your device.</p>
-        </article>
+<div class="band-well">
+  <div class="wrap help" id="help-en">
+    <h2>Help</h2>
+      <div class="help-group">
+        <h3>Habits and the window</h3>
+        <div>
+          <details id="new-en"><summary>What changed in version 3?</summary><p>Everything you had is still there: your habits, your history, your Sparks and your relics. Your past days have already lit panes, up to 28 of them. Insights is now the Journal, with Learn beside it, and Settings opens from the gear on Today and in the Journal.</p></details>
+          <details id="pane-en"><summary>How do I light a pane?</summary><p>Check off a habit today, or focus for at least two minutes. The first of these on a day lights that day’s pane, and it stays lit even if you take the check back. A day lights one pane at most.</p></details>
+          <details id="missed-en"><summary>I missed a day. What did I lose?</summary><p>Nothing in the window: it waits for you. Your 30-day score dips a little, and a habit you come back to after a miss pays double Sparks.</p></details>
+          <details id="pause-en"><summary>How do I take time off?</summary><p>Open a habit and add a pause: one day or several, today, in the past or up to 90 days ahead, for this habit or for all of them. Paused days do not touch your score, and reminders stay quiet.</p></details>
+          <details id="reminder-en"><summary>My reminders do not arrive</summary><p>Check that your device’s settings allow notifications from Focusmith, and that the habit has a reminder. A reminder stays quiet on a day when the habit is already done or paused.</p></details>
+          <details id="widget-en"><summary>How do I add a widget?</summary><p>On iPhone and iPad, touch and hold the Home Screen, tap Edit, then Add Widget (on iOS 17, the + button at the top), and look for Focusmith. On Android, touch and hold the Home Screen, tap Widgets, and look for Focusmith.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Sessions and app blocking</h3>
+        <div>
+          <details id="blocked-en"><summary>Apps still blocked after a session?</summary><p>On Android, and on iPhone and iPad with Focusmith 1.5.1 or later, your apps are unblocked when the session’s time ends, even if Focusmith is closed (on iPhone and iPad, Focusmith’s Screen Time extension removes the blocks). If an app is still blocked after a session, or you use an earlier version on iPhone or iPad, open Focusmith and the block is lifted at once.</p></details>
+          <details id="stop-en"><summary>How do I stop a session early?</summary><p>A session that blocks no apps ends with End. A session that blocks apps has Emergency Exit: type the phrase shown or wait out the 60-second countdown, and tap Unlock Now. Either way, the minutes you focused stay in your piece.</p></details>
+          <details id="needed-en"><summary>Which apps should I never block?</summary><p>Any app you may need for your health or safety, such as medical-device, glucose-monitor, medication-reminder, emergency, navigation, ride or messaging apps. Fortress Mode is a focus aid, not a parental-control or security tool.</p></details>
+          <details id="short-en"><summary>Why can I not block apps in a short session?</summary><p>Blocking needs a session of 15 minutes or more. On iPhone and iPad that is the shortest time after which Apple’s Screen Time can open the apps again on its own.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Premium and your data</h3>
+        <div>
+          <details id="cancel-en"><summary>How do I cancel Premium?</summary><p>On iPhone and iPad, open the Settings app, tap your name, then Subscriptions. On Android, open the Google Play Store app, tap your profile icon, then Payments &amp; subscriptions › Subscriptions. Deleting the app does not cancel a subscription.</p></details>
+          <details id="restore-en"><summary>How do I restore a purchase?</summary><p>Open Settings in Focusmith and tap Restore Purchases, signed in with the same Apple Account or Google Account you bought it with.</p></details>
+          <details id="lapse-en"><summary>What stays when Premium ends?</summary><p>Everything you made: habits, windows, letters, pieces and outfits. You cannot add a habit while you have three or more, and app blocking, the other places and workshops, the Premium flames and sounds and your older Journal pages are locked until you subscribe again.</p></details>
+          <details id="move-en"><summary>Can I move my data to a new device?</summary><p>Your data lives only on your device. If you set up a new iPhone or iPad from a backup of the old one, Focusmith’s data comes with it. On Android it is not part of Google’s backup, so a new phone usually starts fresh.</p></details>
+        </div>
+      </div>
+    <div class="contact">
+      <div>
+        <h2>Write to us</h2>
+        <p>Questions, ideas, or a bug to report: a real person reads every message and tries to answer within a couple of days.</p>
+      </div>
+      <p><a class="button" href="mailto:braniapps@gmail.com">Email support</a><span>braniapps@gmail.com</span></p>
     </div>
   </div>
+</div>
+
 </section>
 
-<section>
-  <div class="wrap">
-    <span class="eyebrow">How scoring works</span>
-    <h2 class="sec-title">Four levels, no cliff edge</h2>
-    <div class="levels">
-        <div class="lvl"><div class="nm">Excellent</div><div class="rg">90%+</div><div class="un">consistency</div></div>
-        <div class="lvl"><div class="nm">Good</div><div class="rg">70–89%</div><div class="un">consistency</div></div>
-        <div class="lvl"><div class="nm">Building</div><div class="rg">50–69%</div><div class="un">consistency</div></div>
-        <div class="lvl"><div class="nm">Starting</div><div class="rg">&lt;50%</div><div class="un">consistency</div></div>
+<section data-lang="pt" id="portugues" lang="pt-BR" data-title="Focusmith: hábitos e timer de foco">
+
+<div class="opening">
+  <div class="opening-text">
+    <h1>Cada dia bom acende um vidro</h1>
+    <p>O Focusmith é um app de hábitos e timer de foco para iPhone, iPad e Android. Sete vidros fazem uma janela, cada lugar novo traz uma carta, e um dia perdido não tira nada de você.</p>
+    <p class="stores"><a class="button" href="https://apps.apple.com/app/focusmith/id6758998919">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.branicio.focusmith">Google Play</a></p>
+    <p><a class="plain" href="#help-pt">Ajuda e contato</a></p>
+  </div>
+  <div class="scene" data-window>
+    <div class="stage">
+      <svg viewBox="0 112 1997 970" aria-hidden="true" focusable="false">
+        <defs><clipPath id="pt-pane-0"><path d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/></clipPath><clipPath id="pt-pane-1"><path d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/></clipPath><clipPath id="pt-pane-2"><path d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/></clipPath><clipPath id="pt-pane-3"><path d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/></clipPath><clipPath id="pt-pane-4"><path d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/></clipPath><clipPath id="pt-pane-5"><path d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/></clipPath><clipPath id="pt-pane-6"><path d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></clipPath></defs>
+        <image href="img/workshop.webp" width="1997" height="1293"/>
+        <g class="night"><g class="pane" clip-path="url(#pt-pane-0)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#pt-pane-1)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#pt-pane-2)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#pt-pane-3)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#pt-pane-4)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#pt-pane-5)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#pt-pane-6)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="leads" fill="none" stroke="#261914" stroke-width="10.0"><circle cx="1363.0" cy="496.8" r="130.9"/><path d="M1428.5 383.4L1518.9 226.9M1494.0 496.8L1674.8 496.8M1428.5 610.2L1518.9 766.8M1297.6 610.2L1207.2 766.8M1232.1 496.8L1051.3 496.8M1297.6 383.4L1207.2 226.9"/></g><path class="flash" d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/><path class="flash" d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/><path class="flash" d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/><path class="flash" d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/><path class="flash" d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/><path class="flash" d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/><path class="flash" d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></g>
+        <rect class="dusk" y="112" width="1997" height="970"/>
+      </svg>
+      <button type="button" class="glass" aria-label="Acender o próximo vidro da janela" data-days="{n} de 7 dias"></button>
+      <div aria-live="polite">
+        <p class="tag">Toque na janela. Um toque, um dia.</p>
+        <button type="button" class="tag post" hidden><img src="img/envelope.webp" width="58" height="40" alt=""><span>Sete dias. Alguém escreveu para você.<b>Abrir a carta</b></span></button>
+      </div>
     </div>
-    <p class="sec-intro" style="margin-top:22px">Your score is completed days divided by eligible days over the last 30 — with pause days removed from the denominator entirely.</p>
+    <dialog class="letter" aria-label="O Farol">
+      <img src="img/windows/lighthouse.webp" width="96" height="96" alt="">
+        <p>Querida forja,</p>
+        <p>Um farol faz uma coisa só. Não corre atrás dos navios nem fica olhando a luz dos outros. Ele gira, e isso basta para trazer as pessoas para casa.</p>
+        <p>Ontem à noite apaguei a minha luz por um minuto, para olhar a sua.</p>
+        <p>O chapéu de chuva já aguentou vinte invernos aqui fora. Com ele, a sua chama fica seca, o que, pelo que me dizem, é importante.</p>
+      <p class="sender">Tomas, o faroleiro</p>
+      <form method="dialog"><button class="button">Fechar</button></form>
+    </dialog>
   </div>
-</section>
+</div>
 
-<section class="band">
+<div class="band-page">
   <div class="wrap">
-    <p class="q">No streaks to break. <em>No guilt, no gimmicks.</em></p>
-    <small>That's the whole idea.</small>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Fortress Mode help</span>
-    <h2 class="sec-title">Ending a focus session</h2>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">🔓</div>
-          <h3>Apps still blocked after a session?</h3>
-          <p>On Android, and on iPhone and iPad with Focusmith 1.5.1 or later, your apps are unblocked when the session’s time ends, even if Focusmith is closed (on iPhone and iPad, Focusmith’s Screen Time extension removes the blocks). If an app is still blocked after a session, or you use an earlier version on iPhone or iPad, open Focusmith and the block is lifted at once.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🚪</div>
-          <h3>Need to stop early?</h3>
-          <p>Tap Emergency Exit during a session, then type the phrase shown or wait out the 60-second countdown, and tap Unlock Now. The session ends and your apps are unblocked.</p>
-        </article>
-
-        <article class="feature wide">
-          <div class="badge">⚠️</div>
-          <h3>Keep the apps you may need</h3>
-          <p>Don’t block apps you may need for your health or safety, such as medical-device, glucose-monitor, medication-reminder, emergency, navigation, ride or messaging apps. Fortress Mode is a focus aid, not a parental-control or security tool.</p>
-        </article>
+    <h2>Uma coisa pequena por dia, e um lugar onde ela aparece</h2>
+    <p class="lead">A maioria dos apps de hábitos conta sequências, e é na sequência quebrada que as pessoas desistem. Aqui, vidro aceso continua aceso. Marque um hábito ou se concentre por dois minutos, e o dia já conta.</p>
+    <div class="tour">
+      <figure class="tour-session"><img src="img/pt/session.webp" width="440" height="694" loading="lazy" alt="Uma sessão em andamento: o tempo que falta, uma ampulheta tomando forma na bigorna e a Brasa ao lado."></figure>
+      <div class="tour-focus">
+        <h3>Seu foco toma forma</h3>
+        <p>Gire o seletor, de 2 minutos a 2 horas. Enquanto você trabalha, uma peça ganha corpo na bigorna, e três marteladas a deixam pronta. Com o Premium, o Modo Fortaleza bloqueia os apps que você escolher até a sessão terminar.</p>
+      </div>
+      <div class="tour-widgets">
+        <img src="img/pt/widgets.webp" width="364" height="362" loading="lazy" alt="Três widgets com a janela redonda e os hábitos que ainda faltam hoje.">
+        <div>
+          <h3>Na sua tela inicial</h3>
+          <p>Veja a sua janela sem abrir o app e marque um hábito ali mesmo. Durante uma sessão, o tempo que falta aparece na tela bloqueada.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="support">
-  <div class="wrap">
-    <span class="eyebrow">Need a hand?</span>
-    <h2 class="sec-title">We're here to help</h2>
-    <p class="sec-intro">Questions, feedback, or a bug to report — send a note and a real person will read it.</p>
-    <a class="cta" href="mailto:braniapps@gmail.com">✉️ Email support</a>
-    <p class="respond">braniapps@gmail.com · we aim to reply within a couple of days</p>
-  </div>
-</section>
-
-</section>
-
-<section data-lang="pt" id="portugues" lang="pt-BR">
-
-<section class="hero">
-  <div class="wrap">
-    <img src="app-icon.png" alt="Focusmith" class="hero-icon">
-    <h1>Focusmith</h1>
-    <p class="lede">Forje hábitos duradouros.</p>
-    <p class="sub">Construa consistência real com acompanhamento de hábitos baseado em ciência, sessões de foco profundo e bloqueio de distrações — sem nenhuma sequência para proteger.</p>
-    <div class="chips">
-        <span class="chip">🚫 Sem anúncios</span>
-        <span class="chip">📵 Sem rastreamento</span>
-        <span class="chip">🔒 Dados só no aparelho</span>
-        <span class="chip">🧪 15 artigos científicos</span>
+    <div class="tour-journal">
+      <div>
+        <h3>Sua semana em uma carta</h3>
+        <p>O Diário guarda os seus dias. Toda semana, a Brasa escreve quanto tempo você se concentrou, qual hábito mais apareceu e o que você retomou depois de uma falta.</p>
+        <dl>
+          <div><dt>A Brasa</dt><dd>Esse foguinho trabalha ao seu lado e usa o que você ganha: um chapéu de bolota, um barquinho de papel, uma tiara de flores.</dd></div>
+          <div><dt>A ciência, com as fontes</dt><dd>17 artigos curtos sobre hábitos, atenção e descanso, com links para os estudos. Todos grátis.</dd></div>
+          <div><dt>Privacidade de verdade</dt><dd>Sem cadastro, sem anúncios, sem rastreadores. O que você registra fica no seu aparelho.</dd></div>
+        </dl>
+      </div>
+      <img src="img/pt/letter.webp" width="404" height="401" loading="lazy" alt="A carta da Brasa sobre a semana passada, no Diário.">
     </div>
   </div>
-</section>
+</div>
 
-<section>
+<div class="band-night">
   <div class="wrap">
-    <span class="eyebrow">O que o Focusmith faz</span>
-    <h2 class="sec-title">Consistência que dá para manter</h2>
-    <p class="sec-intro">A maioria dos apps de hábitos conta sequências, e é na sequência quebrada que as pessoas desistem. O Focusmith pontua os últimos 30 dias — um dia perdido custa alguns pontos, nunca tudo.</p>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">📊</div>
-          <h3>Consistência, não sequências</h3>
-          <p>Uma pontuação móvel de 30 dias que reflete como você está de verdade. Perdeu um dia? Ela cai um pouco. Nunca zera.</p>
-        </article>
+    <h2>Treze lugares, treze cartas</h2>
+    <p class="lead">Uma janela concluída mostra um lugar do vale, e alguém que mora lá escreve para você. Os três primeiros lugares são grátis; os outros vêm com o Premium.</p>
+    <ul class="album">
+        <li><img src="img/windows/village.webp" width="160" height="160" loading="lazy" alt=""><b>Vila da Lareira</b><span>Grátis</span></li>
+        <li><img src="img/windows/watermill.webp" width="160" height="160" loading="lazy" alt=""><b>O Moinho d’Água</b><span>Grátis</span></li>
+        <li><img src="img/windows/orchard.webp" width="160" height="160" loading="lazy" alt=""><b>O Pomar</b><span>Grátis</span></li>
+        <li><img src="img/windows/bridge.webp" width="160" height="160" loading="lazy" alt=""><b>A Ponte de Pedra</b></li>
+        <li><img src="img/windows/forest.webp" width="160" height="160" loading="lazy" alt=""><b>O Pinheiral</b></li>
+        <li><img src="img/windows/pass.webp" width="160" height="160" loading="lazy" alt=""><b>O Passo da Montanha</b></li>
+        <li><img src="img/windows/lake.webp" width="160" height="160" loading="lazy" alt=""><b>O Lago Sereno</b></li>
+        <li><img src="img/windows/lighthouse.webp" width="160" height="160" loading="lazy" alt=""><b>O Farol</b></li>
+        <li><img src="img/windows/greenhouse.webp" width="160" height="160" loading="lazy" alt=""><b>O Jardim de Vidro</b></li>
+        <li><img src="img/windows/observatory.webp" width="160" height="160" loading="lazy" alt=""><b>A Torre das Estrelas</b></li>
+        <li><img src="img/windows/rooftops.webp" width="160" height="160" loading="lazy" alt=""><b>Os Telhados Nevados</b></li>
+        <li><img src="img/windows/aurora.webp" width="160" height="160" loading="lazy" alt=""><b>A Aurora Boreal</b></li>
+        <li><img src="img/windows/sunrise.webp" width="160" height="160" loading="lazy" alt=""><b>Amanhecer no Vale</b></li>
+    </ul>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">⏸️</div>
-          <h3>Dias de pausa</h3>
-          <p>Doente, viajando ou só precisa descansar? Marque um dia de pausa e ele sai totalmente da sua pontuação — não conta como falta.</p>
-        </article>
+<div class="band-page">
+  <div class="wrap score">
+    <div>
+      <h2>Uma pontuação que perdoa</h2>
+      <p class="lead">Ela olha para os últimos 30 dias e conta em quantos dos dias previstos você fez o hábito. Um dia perdido custa alguns pontos, nunca tudo. Dias de pausa por viagem, doença ou descanso ficam de fora, e dá para marcá-los com antecedência.</p>
+    </div>
+    <ul class="levels">
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="147.0 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Excelente</b><span>90% ou mais</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="127.4 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Bom</b><span>70 a 89%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="94.8 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Construindo</b><span>50 a 69%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="45.7 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Começando</b><span>0 a 49%</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <h2>O app grátis já é completo</h2>
+    <div class="plans">
+      <div class="plan free">
+        <h3>Grátis</h3>
+        <ul>
+          <li>3 hábitos</li>
+          <li>O timer de foco, de 2 minutos a 2 horas, com 1 rotina</li>
+          <li>Todos os widgets</li>
+          <li>Os 3 primeiros lugares do vale, com suas cartas</li>
+          <li>A oficina Lareira e Lar, com suas 6 peças</li>
+          <li>Esta semana e a semana passada no Diário</li>
+          <li>Todos os 17 artigos</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <ul>
+          <li>Quantos hábitos e rotinas você quiser</li>
+          <li>Bloqueio de apps enquanto você se concentra</li>
+          <li>Todos os 13 lugares, com suas cartas</li>
+          <li>4 oficinas com 24 peças</li>
+          <li>Todas as chamas, sons e acessórios</li>
+          <li>Seu histórico completo, com tendências e padrões</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">O Premium é uma assinatura, mensal ou anual, com teste gratuito de 7 dias para novos assinantes elegíveis. O app mostra o preço antes da compra.</p>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">🛡️</div>
-          <h3>Modo Fortaleza</h3>
-          <p>Sessões de foco de 15 a 120 minutos com bloqueio opcional de apps. Ele remove a tentação em vez de pedir que você resista.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔨</div>
-          <h3>A Forja</h3>
-          <p>Novidade da versão 2.0. Suas sessões de foco forjam relíquias para a sua oficina, e Brasa, um pequeno companheiro de chama, trabalha na bigorna ao seu lado. Hábitos concluídos rendem Faíscas.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">⚡</div>
-          <h3>Faísca de 2 min</h3>
-          <p>Difícil começar? Comece com dois minutos. Quando eles terminam, o Focusmith oferece a opção de seguir para uma sessão completa.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔥</div>
-          <h3>Mapa de calor e análises</h3>
-          <p>Seis meses de progresso num relance, tendências de consistência, horas de foco e ranking de hábitos.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">📖</div>
-          <h3>Aprenda a ciência</h3>
-          <p>15 artigos sobre formação de hábitos, atenção e autorregulação — com as referências científicas originais.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🎁</div>
-          <h3>Grátis para começar</h3>
-          <p>A partir da versão 2.0, três hábitos, o timer de foco, a oficina inicial e os 15 artigos são gratuitos. O Premium acrescenta hábitos ilimitados, bloqueio de apps, todos os reinos e os gráficos detalhados, com um teste gratuito de 7 dias para novos assinantes elegíveis.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔐</div>
-          <h3>Privado por princípio</h3>
-          <p>Sem conta, sem servidor, sem rastreamento. Tudo fica no seu dispositivo.</p>
-        </article>
+<div class="band-well">
+  <div class="wrap help" id="help-pt">
+    <h2>Ajuda</h2>
+      <div class="help-group">
+        <h3>Os hábitos e a janela</h3>
+        <div>
+          <details id="new-pt"><summary>O que mudou na versão 3?</summary><p>Tudo o que você tinha continua lá: seus hábitos, seu histórico, suas Faíscas e suas relíquias. Os dias que você já tinha registrado também acenderam vidros, no máximo 28. A aba Análises agora é o Diário, com Aprender ao lado, e os Ajustes abrem pela engrenagem em Hoje e no Diário.</p></details>
+          <details id="pane-pt"><summary>Como acendo um vidro?</summary><p>Marque um hábito hoje ou se concentre por pelo menos dois minutos. O que vier primeiro acende o vidro do dia, e ele continua aceso mesmo que você desmarque o hábito. Cada dia acende no máximo um vidro.</p></details>
+          <details id="missed-pt"><summary>Perdi um dia. O que mais eu perdi?</summary><p>Na janela, nada: ela espera por você. Sua pontuação de 30 dias cai um pouco, e um hábito que você retoma depois de uma falta rende Faíscas em dobro.</p></details>
+          <details id="pause-pt"><summary>Como faço uma pausa?</summary><p>Abra um hábito e adicione uma pausa: um dia ou vários, hoje, no passado ou com até 90 dias de antecedência, para esse hábito ou para todos. Os dias de pausa não mexem na sua pontuação, e os lembretes ficam em silêncio.</p></details>
+          <details id="reminder-pt"><summary>Meus lembretes não chegam</summary><p>Veja se os ajustes do seu aparelho permitem notificações do Focusmith e se o hábito tem um lembrete. No dia em que o hábito já está feito ou em pausa, o lembrete fica em silêncio.</p></details>
+          <details id="widget-pt"><summary>Como adiciono um widget?</summary><p>No iPhone e no iPad, mantenha a Tela de Início pressionada, toque em Editar, depois em Adicionar Widget (no iOS 17, o botão + no alto), e procure o Focusmith. No Android, mantenha a tela inicial pressionada, toque em Widgets e procure o Focusmith.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>As sessões e o bloqueio de apps</h3>
+        <div>
+          <details id="blocked-pt"><summary>Apps ainda bloqueados depois de uma sessão?</summary><p>No Android, e no iPhone e no iPad a partir do Focusmith 1.5.1, seus apps são desbloqueados quando o tempo da sessão termina, mesmo com o Focusmith fechado (no iPhone e no iPad, a extensão de Tempo de Uso do Focusmith remove os bloqueios). Se um app continuar bloqueado depois de uma sessão, ou se você usar uma versão anterior no iPhone ou no iPad, abra o Focusmith e o bloqueio é removido imediatamente.</p></details>
+          <details id="stop-pt"><summary>Como encerro uma sessão antes da hora?</summary><p>Se a sessão não bloqueia apps, toque em Encerrar. Se bloqueia, use a Saída de emergência: digite a frase exibida ou espere o fim da contagem regressiva de 60 segundos. Depois, toque em Desbloquear agora. Nos dois casos, os minutos de foco ficam na sua peça.</p></details>
+          <details id="needed-pt"><summary>Quais apps eu nunca devo bloquear?</summary><p>Qualquer app de que você possa precisar para sua saúde ou segurança, como apps de dispositivos médicos, de monitoramento de glicose, de lembretes de medicamentos, de emergência, de navegação, de transporte ou de mensagens. O Modo Fortaleza é um auxílio ao foco, não uma ferramenta de controle parental nem de segurança.</p></details>
+          <details id="short-pt"><summary>Por que não posso bloquear apps em uma sessão curta?</summary><p>O bloqueio precisa de uma sessão de 15 minutos ou mais. No iPhone e no iPad, esse é o prazo mínimo para que o Tempo de Uso da Apple libere os apps sozinho.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>O Premium e os seus dados</h3>
+        <div>
+          <details id="cancel-pt"><summary>Como cancelo o Premium?</summary><p>No iPhone e no iPad, abra o app Ajustes, toque no seu nome e depois em Assinaturas. No Android, abra o app Google Play, toque no ícone do seu perfil e depois em Pagamentos e assinaturas › Assinaturas. Apagar o app não cancela a assinatura.</p></details>
+          <details id="restore-pt"><summary>Como restauro uma compra?</summary><p>Abra os Ajustes do Focusmith e toque em Restaurar compras, usando a mesma Conta Apple ou Conta do Google da compra.</p></details>
+          <details id="lapse-pt"><summary>O que fica quando o Premium termina?</summary><p>Tudo o que é seu: hábitos, janelas, cartas, peças e acessórios. Você não pode adicionar um hábito enquanto tiver três ou mais, e o bloqueio de apps, os outros lugares e oficinas, as chamas e os sons do Premium e as páginas mais antigas do Diário ficam indisponíveis até você assinar de novo.</p></details>
+          <details id="move-pt"><summary>Posso levar meus dados para um aparelho novo?</summary><p>Seus dados ficam só no seu aparelho. Se você configurar um novo iPhone ou iPad a partir de um backup do antigo, os dados do Focusmith vão junto. No Android, eles não fazem parte do backup do Google, então um celular novo normalmente começa do zero.</p></details>
+        </div>
+      </div>
+    <div class="contact">
+      <div>
+        <h2>Fale com a gente</h2>
+        <p>Dúvidas, ideias ou um problema para relatar: uma pessoa de verdade lê cada mensagem e tenta responder em poucos dias.</p>
+      </div>
+      <p><a class="button" href="mailto:braniapps@gmail.com">Escrever para o suporte</a><span>braniapps@gmail.com</span></p>
     </div>
   </div>
+</div>
+
 </section>
 
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Como a pontuação funciona</span>
-    <h2 class="sec-title">Quatro níveis, sem precipício</h2>
-    <div class="levels">
-        <div class="lvl"><div class="nm">Excelente</div><div class="rg">90%+</div><div class="un">consistência</div></div>
-        <div class="lvl"><div class="nm">Bom</div><div class="rg">70–89%</div><div class="un">consistência</div></div>
-        <div class="lvl"><div class="nm">Construindo</div><div class="rg">50–69%</div><div class="un">consistência</div></div>
-        <div class="lvl"><div class="nm">Começando</div><div class="rg">&lt;50%</div><div class="un">consistência</div></div>
+<section data-lang="es" id="espanol" lang="es" data-title="Focusmith: app de hábitos y temporizador de enfoque">
+
+<div class="opening">
+  <div class="opening-text">
+    <h1>Cada buen día enciende un vidrio</h1>
+    <p>Focusmith es una app de hábitos y un temporizador de enfoque para iPhone, iPad y Android. Siete vidrios forman una ventana al valle, cada lugar nuevo trae una carta y faltar un día no apaga nada.</p>
+    <p class="stores"><a class="button" href="https://apps.apple.com/app/focusmith/id6758998919">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.branicio.focusmith">Google Play</a></p>
+    <p><a class="plain" href="#help-es">Ayuda y contacto</a></p>
+  </div>
+  <div class="scene" data-window>
+    <div class="stage">
+      <svg viewBox="0 112 1997 970" aria-hidden="true" focusable="false">
+        <defs><clipPath id="es-pane-0"><path d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/></clipPath><clipPath id="es-pane-1"><path d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/></clipPath><clipPath id="es-pane-2"><path d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/></clipPath><clipPath id="es-pane-3"><path d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/></clipPath><clipPath id="es-pane-4"><path d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/></clipPath><clipPath id="es-pane-5"><path d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/></clipPath><clipPath id="es-pane-6"><path d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></clipPath></defs>
+        <image href="img/workshop.webp" width="1997" height="1293"/>
+        <g class="night"><g class="pane" clip-path="url(#es-pane-0)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#es-pane-1)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#es-pane-2)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#es-pane-3)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#es-pane-4)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#es-pane-5)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#es-pane-6)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="leads" fill="none" stroke="#261914" stroke-width="10.0"><circle cx="1363.0" cy="496.8" r="130.9"/><path d="M1428.5 383.4L1518.9 226.9M1494.0 496.8L1674.8 496.8M1428.5 610.2L1518.9 766.8M1297.6 610.2L1207.2 766.8M1232.1 496.8L1051.3 496.8M1297.6 383.4L1207.2 226.9"/></g><path class="flash" d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/><path class="flash" d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/><path class="flash" d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/><path class="flash" d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/><path class="flash" d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/><path class="flash" d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/><path class="flash" d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></g>
+        <rect class="dusk" y="112" width="1997" height="970"/>
+      </svg>
+      <button type="button" class="glass" aria-label="Encender el siguiente vidrio de la ventana" data-days="{n} de 7 días"></button>
+      <div aria-live="polite">
+        <p class="tag">Toca la ventana: un toque, un día.</p>
+        <button type="button" class="tag post" hidden><img src="img/envelope.webp" width="58" height="40" alt=""><span>Siete días. Alguien te escribió.<b>Abrir la carta</b></span></button>
+      </div>
     </div>
-    <p class="sec-intro" style="margin-top:22px">Sua pontuação é o número de dias concluídos dividido pelos dias elegíveis nos últimos 30 — com os dias de pausa removidos por completo do denominador.</p>
+    <dialog class="letter" aria-label="El Faro">
+      <img src="img/windows/lighthouse.webp" width="96" height="96" alt="">
+        <p>Querida forja:</p>
+        <p>Un faro hace una sola cosa. No corre detrás de los barcos ni se fija en la luz de los demás. Gira, y con eso basta para que la gente vuelva a casa.</p>
+        <p>Anoche apagué mi lámpara un minuto, para mirar la tuya.</p>
+        <p>El sombrero de lluvia ha aguantado aquí veinte inviernos. Con él, tu llama no se mojará. Me dicen que eso es importante.</p>
+      <p class="sender">Tomas, el farero</p>
+      <form method="dialog"><button class="button">Cerrar</button></form>
+    </dialog>
   </div>
-</section>
+</div>
 
-<section class="band">
+<div class="band-page">
   <div class="wrap">
-    <p class="q">Nenhuma sequência para quebrar. <em>Sem culpa, sem truques.</em></p>
-    <small>É essa a ideia.</small>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Ajuda do Modo Fortaleza</span>
-    <h2 class="sec-title">Como encerrar uma sessão de foco</h2>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">🔓</div>
-          <h3>Apps ainda bloqueados depois de uma sessão?</h3>
-          <p>No Android, e no iPhone e no iPad a partir do Focusmith 1.5.1, seus apps são desbloqueados quando o tempo da sessão termina, mesmo com o Focusmith fechado (no iPhone e no iPad, a extensão de Tempo de Uso do Focusmith remove os bloqueios). Se um app continuar bloqueado depois de uma sessão, ou se você usar uma versão anterior no iPhone ou no iPad, abra o Focusmith e o bloqueio é removido imediatamente.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🚪</div>
-          <h3>Precisa parar antes?</h3>
-          <p>Toque em Saída de emergência durante uma sessão, depois digite a frase exibida ou espere até o fim da contagem regressiva de 60 segundos e toque em Desbloquear agora. A sessão termina e seus apps são desbloqueados.</p>
-        </article>
-
-        <article class="feature wide">
-          <div class="badge">⚠️</div>
-          <h3>Deixe livres os apps de que você pode precisar</h3>
-          <p>Não bloqueie apps de que você possa precisar para sua saúde ou segurança, como apps de dispositivos médicos, de monitoramento de glicose, de lembretes de medicamentos, de emergência, de navegação, de transporte ou de mensagens. O Modo Fortaleza é um auxílio ao foco, não uma ferramenta de controle parental nem de segurança.</p>
-        </article>
+    <h2>Algo pequeño cada día y un lugar donde verlo</h2>
+    <p class="lead">La mayoría de las apps de hábitos cuentan rachas, y es en la racha rota donde la gente abandona. Aquí un vidrio encendido sigue encendido. Marca un hábito o enfócate dos minutos, y el día cuenta.</p>
+    <div class="tour">
+      <figure class="tour-session"><img src="img/es/session.webp" width="440" height="694" loading="lazy" alt="Una sesión en curso: el tiempo restante, un reloj de arena que toma forma en el yunque y Brasa a su lado."></figure>
+      <div class="tour-focus">
+        <h3>Enfócate y forja algo tuyo</h3>
+        <p>Gira el dial, de 2 minutos a 2 horas. Una pieza toma forma en el yunque mientras trabajas, y con tres golpes de martillo queda lista. Con Premium, el Modo Fortaleza bloquea las apps que elijas hasta que termine la sesión.</p>
+      </div>
+      <div class="tour-widgets">
+        <img src="img/es/widgets.webp" width="364" height="362" loading="lazy" alt="Tres widgets con la ventana redonda y los hábitos que quedan para hoy.">
+        <div>
+          <h3>En tu pantalla de inicio</h3>
+          <p>Mira tu ventana sin abrir la app y marca un hábito ahí mismo. Durante una sesión, el tiempo restante se ve también en la pantalla bloqueada.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="support">
-  <div class="wrap">
-    <span class="eyebrow">Precisa de ajuda?</span>
-    <h2 class="sec-title">Estamos aqui para ajudar</h2>
-    <p class="sec-intro">Dúvidas, sugestões ou um problema para relatar — mande uma mensagem e uma pessoa de verdade vai ler.</p>
-    <a class="cta" href="mailto:braniapps@gmail.com">✉️ Falar com o suporte</a>
-    <p class="respond">braniapps@gmail.com · normalmente respondemos em alguns dias</p>
-  </div>
-</section>
-
-</section>
-
-<section data-lang="es" id="espanol" lang="es">
-
-<section class="hero">
-  <div class="wrap">
-    <img src="app-icon.png" alt="Focusmith" class="hero-icon">
-    <h1>Focusmith</h1>
-    <p class="lede">Forja hábitos duraderos.</p>
-    <p class="sub">Construye constancia real con seguimiento de hábitos basado en ciencia, sesiones de enfoque profundo y bloqueo de distracciones, sin ninguna racha que proteger.</p>
-    <div class="chips">
-        <span class="chip">🚫 Sin anuncios</span>
-        <span class="chip">📵 Sin rastreo</span>
-        <span class="chip">🔒 Datos solo en tu equipo</span>
-        <span class="chip">🧪 15 artículos científicos</span>
+    <div class="tour-journal">
+      <div>
+        <h3>Una carta sobre tu semana</h3>
+        <p>El Diario guarda tus días. Cada semana, Brasa te cuenta cuánto tiempo te enfocaste, qué hábito repetiste más y cuál retomaste después de un día perdido.</p>
+        <dl>
+          <div><dt>Brasa</dt><dd>Tu pequeña llama trabaja a tu lado y se pone lo que vas ganando: un gorro de bellota, un barquito de papel, una corona de flores.</dd></div>
+          <div><dt>La ciencia, con sus fuentes</dt><dd>17 artículos breves sobre hábitos, atención y descanso, con enlaces a los estudios en que se basan. Todos son gratis.</dd></div>
+          <div><dt>Privado por principio</dt><dd>Sin cuenta, sin anuncios, sin rastreadores. Lo que registras se queda en tu dispositivo.</dd></div>
+        </dl>
+      </div>
+      <img src="img/es/letter.webp" width="404" height="401" loading="lazy" alt="La carta de Brasa sobre la semana pasada, en el Diario.">
     </div>
   </div>
-</section>
+</div>
 
-<section>
+<div class="band-night">
   <div class="wrap">
-    <span class="eyebrow">Qué hace Focusmith</span>
-    <h2 class="sec-title">Constancia que sí puedes mantener</h2>
-    <p class="sec-intro">La mayoría de las apps de hábitos cuenta rachas, y es en la racha rota donde la gente abandona. Focusmith puntúa los últimos 30 días: un día perdido cuesta unos puntos, nunca todo.</p>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">📊</div>
-          <h3>Constancia, no rachas</h3>
-          <p>Una puntuación móvil de 30 días que refleja cómo vas de verdad. ¿Perdiste un día? Baja un poco. Nunca vuelve a cero.</p>
-        </article>
+    <h2>Trece lugares, trece cartas</h2>
+    <p class="lead">Una ventana terminada te muestra un lugar del valle, y alguien que vive allí te escribe. El plan gratuito incluye los primeros tres lugares; los demás vienen con Premium.</p>
+    <ul class="album">
+        <li><img src="img/windows/village.webp" width="160" height="160" loading="lazy" alt=""><b>La Aldea del Fogón</b><span>Gratis</span></li>
+        <li><img src="img/windows/watermill.webp" width="160" height="160" loading="lazy" alt=""><b>El Molino de Agua</b><span>Gratis</span></li>
+        <li><img src="img/windows/orchard.webp" width="160" height="160" loading="lazy" alt=""><b>El Manzanar</b><span>Gratis</span></li>
+        <li><img src="img/windows/bridge.webp" width="160" height="160" loading="lazy" alt=""><b>El Puente de Piedra</b></li>
+        <li><img src="img/windows/forest.webp" width="160" height="160" loading="lazy" alt=""><b>El Bosque de Pinos</b></li>
+        <li><img src="img/windows/pass.webp" width="160" height="160" loading="lazy" alt=""><b>El Paso de Montaña</b></li>
+        <li><img src="img/windows/lake.webp" width="160" height="160" loading="lazy" alt=""><b>El Lago en Calma</b></li>
+        <li><img src="img/windows/lighthouse.webp" width="160" height="160" loading="lazy" alt=""><b>El Faro</b></li>
+        <li><img src="img/windows/greenhouse.webp" width="160" height="160" loading="lazy" alt=""><b>El Jardín de Cristal</b></li>
+        <li><img src="img/windows/observatory.webp" width="160" height="160" loading="lazy" alt=""><b>La Torre de los Astros</b></li>
+        <li><img src="img/windows/rooftops.webp" width="160" height="160" loading="lazy" alt=""><b>Los Tejados Nevados</b></li>
+        <li><img src="img/windows/aurora.webp" width="160" height="160" loading="lazy" alt=""><b>La Aurora Boreal</b></li>
+        <li><img src="img/windows/sunrise.webp" width="160" height="160" loading="lazy" alt=""><b>Amanecer en el Valle</b></li>
+    </ul>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">⏸️</div>
-          <h3>Días de pausa</h3>
-          <p>¿Enfermo, de viaje o simplemente necesitas descansar? Marca un día de pausa y sale por completo de tu puntuación: no cuenta como falta.</p>
-        </article>
+<div class="band-page">
+  <div class="wrap score">
+    <div>
+      <h2>Una puntuación que perdona</h2>
+      <p class="lead">Se calcula con tus últimos 30 días: de los que tenías planeados, en cuántos hiciste el hábito. Un día perdido cuesta unos pocos puntos, nunca todo. Los días libres por viaje, enfermedad o descanso quedan fuera del cálculo, y puedes marcarlos con anticipación.</p>
+    </div>
+    <ul class="levels">
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="147.0 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Excelente</b><span>90% o más</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="127.4 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Bueno</b><span>70 a 89%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="94.8 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Progresando</b><span>50 a 69%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="45.7 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Empezando</b><span>0 a 49%</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <h2>Gratis no significa a medias</h2>
+    <div class="plans">
+      <div class="plan free">
+        <h3>Gratis</h3>
+        <ul>
+          <li>3 hábitos</li>
+          <li>El temporizador de enfoque, de 2 minutos a 2 horas, con 1 rutina</li>
+          <li>Todos los widgets</li>
+          <li>Los primeros 3 lugares del valle, con sus cartas</li>
+          <li>El taller Hogar y Fogón con sus 6 piezas</li>
+          <li>Esta semana y la pasada en el Diario</li>
+          <li>Los 17 artículos</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <ul>
+          <li>Todos los hábitos y rutinas que quieras</li>
+          <li>Bloqueo de apps mientras te enfocas</li>
+          <li>Los 13 lugares y sus cartas</li>
+          <li>4 talleres con 24 piezas</li>
+          <li>Todos los sonidos, llamas y accesorios</li>
+          <li>Tu historial completo, con tendencias y patrones</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Premium es una suscripción mensual o anual, con una prueba gratis de 7 días para nuevos suscriptores que cumplan los requisitos. La app te muestra el precio antes de que compres.</p>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">🛡️</div>
-          <h3>Modo Fortaleza</h3>
-          <p>Sesiones de enfoque de 15 a 120 minutos con bloqueo opcional de apps. Quita la tentación en lugar de pedirte que te resistas.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔨</div>
-          <h3>La Forja</h3>
-          <p>Novedad de la versión 2.0. Tus sesiones de enfoque forjan reliquias para tu taller, y Brasa, un pequeño compañero de llama, trabaja en el yunque a tu lado. Los hábitos completados te dan Chispas.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">⚡</div>
-          <h3>Chispa de 2 min</h3>
-          <p>¿Cuesta empezar? Empieza con dos minutos. Cuando terminan, Focusmith te ofrece seguir con una sesión completa.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔥</div>
-          <h3>Mapa de calor y análisis</h3>
-          <p>Seis meses de progreso de un vistazo, tendencias de constancia, horas de enfoque y clasificación de hábitos.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">📖</div>
-          <h3>Aprende la ciencia</h3>
-          <p>15 artículos sobre formación de hábitos, atención y autorregulación, con sus referencias científicas originales.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🎁</div>
-          <h3>Gratis para empezar</h3>
-          <p>A partir de la versión 2.0, tres hábitos, el temporizador de enfoque, el taller inicial y los 15 artículos son gratuitos. Premium añade hábitos ilimitados, bloqueo de apps, todos los reinos y los gráficos detallados, con una prueba gratuita de 7 días para nuevos suscriptores elegibles.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔐</div>
-          <h3>Privado por diseño</h3>
-          <p>Sin cuenta, sin servidor, sin rastreo. Todo se queda en tu dispositivo.</p>
-        </article>
+<div class="band-well">
+  <div class="wrap help" id="help-es">
+    <h2>Ayuda</h2>
+      <div class="help-group">
+        <h3>Los hábitos y la ventana</h3>
+        <div>
+          <details id="new-es"><summary>¿Qué cambió en la versión 3?</summary><p>Todo lo que tenías sigue ahí: tus hábitos, tu historial, tus Chispas y tus reliquias. Tus días anteriores ya encendieron hasta 28 vidrios. La pestaña Progreso ahora es el Diario, con Aprender a su lado, y Configuración se abre con el engranaje, en Hoy y en el Diario.</p></details>
+          <details id="pane-es"><summary>¿Cómo enciendo un vidrio?</summary><p>Marca un hábito de hoy o enfócate al menos dos minutos. Lo primero que hagas en el día enciende el vidrio de ese día, que sigue encendido aunque después desmarques el hábito. Cada día enciende un vidrio como máximo.</p></details>
+          <details id="missed-es"><summary>Falté un día. ¿Qué perdí?</summary><p>En la ventana, nada: te espera. Tu puntuación de 30 días baja un poco, y un hábito que retomas después de un día perdido paga el doble de Chispas.</p></details>
+          <details id="pause-es"><summary>¿Cómo me tomo unos días libres?</summary><p>Abre un hábito y agrega una pausa: un día o varios, hoy, en el pasado o con hasta 90 días de anticipación, para ese hábito o para todos. Los días de pausa no afectan tu puntuación, y los recordatorios guardan silencio.</p></details>
+          <details id="reminder-es"><summary>Mis recordatorios no llegan</summary><p>Revisa que la configuración de tu dispositivo permita las notificaciones de Focusmith y que el hábito tenga un recordatorio. Un recordatorio no suena si ese día el hábito ya está hecho o en pausa.</p></details>
+          <details id="widget-es"><summary>¿Cómo agrego un widget?</summary><p>En iPhone y iPad, mantén presionado un espacio vacío de la pantalla de inicio, toca Editar, luego Agregar widget (en iOS 17, el botón + de arriba), y busca Focusmith. En Android, mantén presionado un espacio vacío de la pantalla principal, toca Widgets y busca Focusmith.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Sesiones y bloqueo de apps</h3>
+        <div>
+          <details id="blocked-es"><summary>Mis apps siguen bloqueadas después de una sesión</summary><p>En Android, y en iPhone y iPad a partir de Focusmith 1.5.1, tus apps se desbloquean cuando se acaba el tiempo de la sesión, aunque Focusmith esté cerrado (en iPhone y iPad, la extensión de Tiempo en pantalla de Focusmith quita los bloqueos). Si una app sigue bloqueada después de una sesión, o si usas una versión anterior en iPhone o iPad, abre Focusmith y el bloqueo se quita de inmediato.</p></details>
+          <details id="stop-es"><summary>¿Cómo termino una sesión antes de tiempo?</summary><p>Si la sesión no bloquea apps, toca Terminar. Si las bloquea, toca Salida de emergencia, escribe la frase que se muestra o espera a que termine la cuenta regresiva de 60 segundos, y toca Desbloquear ahora. En ambos casos, los minutos de enfoque se quedan en tu pieza.</p></details>
+          <details id="needed-es"><summary>¿Qué apps no debo bloquear nunca?</summary><p>Las que puedas necesitar para tu salud o tu seguridad, como apps de dispositivos médicos, monitores de glucosa, recordatorios de medicamentos, emergencias, navegación, transporte o mensajería. El Modo Fortaleza es una ayuda para el enfoque, no una herramienta de control parental ni de seguridad.</p></details>
+          <details id="short-es"><summary>¿Por qué no puedo bloquear apps en una sesión corta?</summary><p>Para bloquear apps, una sesión debe durar al menos 15 minutos. En iPhone y iPad, ese es el plazo más corto tras el cual Tiempo en pantalla, de Apple, puede desbloquear las apps por sí solo.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Premium y tus datos</h3>
+        <div>
+          <details id="cancel-es"><summary>¿Cómo cancelo Premium?</summary><p>En iPhone y iPad, abre la app Configuración, toca tu nombre y luego Suscripciones. En Android, abre la app Google Play Store, toca tu ícono de perfil y luego Pagos y suscripciones › Suscripciones. Eliminar la app no cancela la suscripción.</p></details>
+          <details id="restore-es"><summary>¿Cómo restauro una compra?</summary><p>En Focusmith, abre Configuración y toca Restaurar compras. Tu dispositivo debe usar la misma cuenta de Apple o de Google con la que compraste.</p></details>
+          <details id="lapse-es"><summary>¿Qué conservo cuando termina Premium?</summary><p>Todo lo que ya es tuyo: hábitos, ventanas, cartas, piezas y accesorios. No puedes agregar otro hábito mientras tengas tres o más, y el bloqueo de apps, los demás lugares y talleres, las llamas y los sonidos de Premium y las páginas más antiguas del Diario no están disponibles hasta que vuelvas a suscribirte.</p></details>
+          <details id="move-es"><summary>¿Puedo pasar mis datos a un dispositivo nuevo?</summary><p>Tus datos viven solo en tu dispositivo. Si configuras un iPhone o iPad nuevo con una copia de seguridad del anterior, los datos de Focusmith vienen incluidos. En Android no forman parte de la copia de seguridad de Google, así que en un teléfono nuevo normalmente empiezas de cero.</p></details>
+        </div>
+      </div>
+    <div class="contact">
+      <div>
+        <h2>Escríbenos</h2>
+        <p>Preguntas, ideas o un error que reportar: una persona de verdad lee cada mensaje e intenta responder en un par de días.</p>
+      </div>
+      <p><a class="button" href="mailto:braniapps@gmail.com">Escribir a soporte</a><span>braniapps@gmail.com</span></p>
     </div>
   </div>
+</div>
+
 </section>
 
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Cómo funciona la puntuación</span>
-    <h2 class="sec-title">Cuatro niveles, sin precipicio</h2>
-    <div class="levels">
-        <div class="lvl"><div class="nm">Excelente</div><div class="rg">90%+</div><div class="un">constancia</div></div>
-        <div class="lvl"><div class="nm">Bueno</div><div class="rg">70–89%</div><div class="un">constancia</div></div>
-        <div class="lvl"><div class="nm">Progresando</div><div class="rg">50–69%</div><div class="un">constancia</div></div>
-        <div class="lvl"><div class="nm">Empezando</div><div class="rg">&lt;50%</div><div class="un">constancia</div></div>
+<section data-lang="fr" id="francais" lang="fr" data-title="Focusmith : suivi d’habitudes et minuteur de concentration">
+
+<div class="opening">
+  <div class="opening-text">
+    <h1>Un geste par jour allume un carreau</h1>
+    <p>Focusmith est un suivi d’habitudes et un minuteur de concentration pour iPhone, iPad et Android. Sept carreaux font une fenêtre, chaque nouveau lieu apporte une lettre, et un jour manqué n’éteint rien.</p>
+    <p class="stores"><a class="button" href="https://apps.apple.com/app/focusmith/id6758998919">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.branicio.focusmith">Google Play</a></p>
+    <p><a class="plain" href="#help-fr">Aide et contact</a></p>
+  </div>
+  <div class="scene" data-window>
+    <div class="stage">
+      <svg viewBox="0 112 1997 970" aria-hidden="true" focusable="false">
+        <defs><clipPath id="fr-pane-0"><path d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/></clipPath><clipPath id="fr-pane-1"><path d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/></clipPath><clipPath id="fr-pane-2"><path d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/></clipPath><clipPath id="fr-pane-3"><path d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/></clipPath><clipPath id="fr-pane-4"><path d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/></clipPath><clipPath id="fr-pane-5"><path d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/></clipPath><clipPath id="fr-pane-6"><path d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></clipPath></defs>
+        <image href="img/workshop.webp" width="1997" height="1293"/>
+        <g class="night"><g class="pane" clip-path="url(#fr-pane-0)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#fr-pane-1)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#fr-pane-2)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#fr-pane-3)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#fr-pane-4)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#fr-pane-5)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#fr-pane-6)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="leads" fill="none" stroke="#261914" stroke-width="10.0"><circle cx="1363.0" cy="496.8" r="130.9"/><path d="M1428.5 383.4L1518.9 226.9M1494.0 496.8L1674.8 496.8M1428.5 610.2L1518.9 766.8M1297.6 610.2L1207.2 766.8M1232.1 496.8L1051.3 496.8M1297.6 383.4L1207.2 226.9"/></g><path class="flash" d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/><path class="flash" d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/><path class="flash" d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/><path class="flash" d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/><path class="flash" d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/><path class="flash" d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/><path class="flash" d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></g>
+        <rect class="dusk" y="112" width="1997" height="970"/>
+      </svg>
+      <button type="button" class="glass" aria-label="Allumer le prochain carreau de la fenêtre" data-days="Jour {n} sur 7"></button>
+      <div aria-live="polite">
+        <p class="tag">Touchez la fenêtre. Un geste, un jour.</p>
+        <button type="button" class="tag post" hidden><img src="img/envelope.webp" width="58" height="40" alt=""><span>Sept jours. Quelqu’un vous a écrit.<b>Ouvrir la lettre</b></span></button>
+      </div>
     </div>
-    <p class="sec-intro" style="margin-top:22px">Tu puntuación es el número de días completados dividido entre los días elegibles de los últimos 30, con los días de pausa eliminados por completo del denominador.</p>
+    <dialog class="letter" aria-label="Le phare">
+      <img src="img/windows/lighthouse.webp" width="96" height="96" alt="">
+        <p>Bonjour à la forge,</p>
+        <p>Un phare ne fait qu’une chose. Il ne court pas après les bateaux et ne regarde pas la lumière des autres. Il tourne, et cela suffit à ramener les gens chez eux.</p>
+        <p>Hier soir, j’ai éteint ma lampe une minute, pour regarder la vôtre.</p>
+        <p>Ce chapeau de pluie a tenu vingt hivers ici. Votre flamme restera au sec, et il paraît que c’est important.</p>
+      <p class="sender">Tomas, le gardien du phare</p>
+      <form method="dialog"><button class="button">Fermer</button></form>
+    </dialog>
   </div>
-</section>
+</div>
 
-<section class="band">
+<div class="band-page">
   <div class="wrap">
-    <p class="q">Sin rachas que romper. <em>Sin culpa, sin trucos.</em></p>
-    <small>Esa es toda la idea.</small>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Ayuda del Modo Fortaleza</span>
-    <h2 class="sec-title">Cómo terminar una sesión de enfoque</h2>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">🔓</div>
-          <h3>¿Tus apps siguen bloqueadas después de una sesión?</h3>
-          <p>En Android, y en iPhone y iPad a partir de Focusmith 1.5.1, tus apps se desbloquean cuando se acaba el tiempo de la sesión, aunque Focusmith esté cerrado (en iPhone y iPad, la extensión de Tiempo de Uso de Focusmith quita los bloqueos). Si una app sigue bloqueada después de una sesión, o si usas una versión anterior en iPhone o iPad, abre Focusmith y el bloqueo se quita de inmediato.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🚪</div>
-          <h3>¿Necesitas terminar antes?</h3>
-          <p>Toca Salida de emergencia durante una sesión; luego escribe la frase que se muestra o espera a que termine la cuenta regresiva de 60 segundos, y toca Desbloquear ahora. La sesión termina y tus apps se desbloquean.</p>
-        </article>
-
-        <article class="feature wide">
-          <div class="badge">⚠️</div>
-          <h3>Deja libres las apps que puedas necesitar</h3>
-          <p>No bloquees apps que puedas necesitar para tu salud o tu seguridad, como apps de dispositivos médicos, monitores de glucosa, recordatorios de medicamentos, emergencias, navegación, transporte o mensajería. El Modo Fortaleza es una ayuda para el enfoque, no una herramienta de control parental ni de seguridad.</p>
-        </article>
+    <h2>Une petite chose par jour, et un endroit où la voir</h2>
+    <p class="lead">La plupart des apps d’habitudes comptent les séries, et c’est quand la série se brise que l’on abandonne. Ici, un carreau allumé reste allumé. Cochez une habitude ou concentrez-vous deux minutes, et la journée compte.</p>
+    <div class="tour">
+      <figure class="tour-session"><img src="img/fr/session.webp" width="440" height="694" loading="lazy" alt="Une session en cours : le temps restant, un sablier qui prend forme sur l’enclume, et Braise à côté."></figure>
+      <div class="tour-focus">
+        <h3>Votre attention prend forme</h3>
+        <p>Tournez le cadran, de 2 minutes à 2 heures. Une pièce naît sur l’enclume pendant que vous travaillez, et trois coups de marteau la terminent. Avec Premium, le Mode Forteresse bloque les apps que vous choisissez jusqu’à la fin de la session.</p>
+      </div>
+      <div class="tour-widgets">
+        <img src="img/fr/widgets.webp" width="364" height="362" loading="lazy" alt="Trois widgets avec la fenêtre ronde et les habitudes encore à faire aujourd’hui.">
+        <div>
+          <h3>Jusque sur votre écran d’accueil</h3>
+          <p>Regardez votre fenêtre sans ouvrir l’app, et cochez une habitude directement dans le widget. Pendant une session, le temps restant s’affiche sur l’écran verrouillé.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="support">
-  <div class="wrap">
-    <span class="eyebrow">¿Necesitas ayuda?</span>
-    <h2 class="sec-title">Estamos para ayudarte</h2>
-    <p class="sec-intro">Dudas, comentarios o un error que reportar: escríbenos y una persona real lo leerá.</p>
-    <a class="cta" href="mailto:braniapps@gmail.com">✉️ Escribir a soporte</a>
-    <p class="respond">braniapps@gmail.com · solemos responder en un par de días</p>
-  </div>
-</section>
-
-</section>
-
-<section data-lang="fr" id="francais" lang="fr">
-
-<section class="hero">
-  <div class="wrap">
-    <img src="app-icon.png" alt="Focusmith" class="hero-icon">
-    <h1>Focusmith</h1>
-    <p class="lede">Forgez des habitudes durables.</p>
-    <p class="sub">Construisez une vraie régularité grâce à un suivi d’habitudes fondé sur la science, des sessions de concentration profonde et le blocage des distractions — sans aucune série à protéger.</p>
-    <div class="chips">
-        <span class="chip">🚫 Jamais de publicité</span>
-        <span class="chip">📵 Aucun pistage</span>
-        <span class="chip">🔒 Données sur l’appareil</span>
-        <span class="chip">🧪 15 articles scientifiques</span>
+    <div class="tour-journal">
+      <div>
+        <h3>Votre semaine dans une lettre</h3>
+        <p>Le Journal garde vos jours. Chaque semaine, Braise y note votre temps de concentration, l’habitude revenue le plus souvent et vos reprises après un jour manqué.</p>
+        <dl>
+          <div><dt>Braise</dt><dd>Votre petite flamme travaille à vos côtés et porte ce que vous gagnez : une cupule de chêne, un bateau en papier, une couronne de fleurs.</dd></div>
+          <div><dt>La science, sources à l’appui</dt><dd>17 courts articles sur les habitudes, l’attention et le repos, avec des liens vers les études. Tous gratuits.</dd></div>
+          <div><dt>Privé, par principe</dt><dd>Ni compte, ni publicité, ni traceur. Ce que vous saisissez reste sur votre appareil.</dd></div>
+        </dl>
+      </div>
+      <img src="img/fr/letter.webp" width="404" height="401" loading="lazy" alt="La lettre de Braise sur la semaine dernière, dans le Journal.">
     </div>
   </div>
-</section>
+</div>
 
-<section>
+<div class="band-night">
   <div class="wrap">
-    <span class="eyebrow">Ce que fait Focusmith</span>
-    <h2 class="sec-title">Une régularité vraiment tenable</h2>
-    <p class="sec-intro">La plupart des apps d’habitudes comptent les séries, et c’est quand la série se brise que l’on abandonne. Focusmith note plutôt les 30 derniers jours : un jour manqué coûte quelques points, jamais tout.</p>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">📊</div>
-          <h3>La régularité, pas les séries</h3>
-          <p>Un score glissant sur 30 jours qui reflète où vous en êtes vraiment. Un jour manqué le fait un peu baisser. Il ne retombe jamais à zéro.</p>
-        </article>
+    <h2>Treize lieux, treize lettres</h2>
+    <p class="lead">Une fenêtre terminée vous montre un lieu de la vallée, et quelqu’un qui y vit vous écrit. Les trois premiers lieux sont dans l’app gratuite, les autres viennent avec Premium.</p>
+    <ul class="album">
+        <li><img src="img/windows/village.webp" width="160" height="160" loading="lazy" alt=""><b>Le village de l’âtre</b><span>Gratuit</span></li>
+        <li><img src="img/windows/watermill.webp" width="160" height="160" loading="lazy" alt=""><b>Le moulin à eau</b><span>Gratuit</span></li>
+        <li><img src="img/windows/orchard.webp" width="160" height="160" loading="lazy" alt=""><b>Le verger</b><span>Gratuit</span></li>
+        <li><img src="img/windows/bridge.webp" width="160" height="160" loading="lazy" alt=""><b>Le pont de pierre</b></li>
+        <li><img src="img/windows/forest.webp" width="160" height="160" loading="lazy" alt=""><b>La forêt de pins</b></li>
+        <li><img src="img/windows/pass.webp" width="160" height="160" loading="lazy" alt=""><b>Le col de montagne</b></li>
+        <li><img src="img/windows/lake.webp" width="160" height="160" loading="lazy" alt=""><b>Le lac tranquille</b></li>
+        <li><img src="img/windows/lighthouse.webp" width="160" height="160" loading="lazy" alt=""><b>Le phare</b></li>
+        <li><img src="img/windows/greenhouse.webp" width="160" height="160" loading="lazy" alt=""><b>Le jardin de verre</b></li>
+        <li><img src="img/windows/observatory.webp" width="160" height="160" loading="lazy" alt=""><b>La tour aux étoiles</b></li>
+        <li><img src="img/windows/rooftops.webp" width="160" height="160" loading="lazy" alt=""><b>Les toits sous la neige</b></li>
+        <li><img src="img/windows/aurora.webp" width="160" height="160" loading="lazy" alt=""><b>Les aurores boréales</b></li>
+        <li><img src="img/windows/sunrise.webp" width="160" height="160" loading="lazy" alt=""><b>L’aube sur la vallée</b></li>
+    </ul>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">⏸️</div>
-          <h3>Jours de pause</h3>
-          <p>Malade, en voyage ou simplement besoin de repos ? Marquez un jour de pause : il sort entièrement de votre score et ne compte pas comme un jour manqué.</p>
-        </article>
+<div class="band-page">
+  <div class="wrap score">
+    <div>
+      <h2>Un score qui pardonne</h2>
+      <p class="lead">C’est la part des jours prévus où vous avez tenu votre habitude, sur les 30 derniers jours. Un jour manqué coûte quelques points, jamais tout. Les jours de voyage, de maladie ou de repos n’entrent pas dans le calcul, et vous pouvez les noter à l’avance.</p>
+    </div>
+    <ul class="levels">
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="147.0 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Excellent</b><span>90 % ou plus</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="127.4 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Bon</b><span>70 à 89 %</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="94.8 163.4" transform="rotate(-90 32 32)"/></svg><div><b>En progrès</b><span>50 à 69 %</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="45.7 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Débutant</b><span>0 à 49 %</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <h2>L’app gratuite se suffit à elle-même</h2>
+    <div class="plans">
+      <div class="plan free">
+        <h3>Gratuit</h3>
+        <ul>
+          <li>3 habitudes</li>
+          <li>Le minuteur de concentration, de 2 minutes à 2 heures, avec 1 routine</li>
+          <li>Tous les widgets</li>
+          <li>Les 3 premiers lieux de la vallée, avec leurs lettres</li>
+          <li>L’atelier Foyer chaleureux et ses 6 pièces à fabriquer</li>
+          <li>Cette semaine et la semaine dernière dans le Journal</li>
+          <li>Les 17 articles</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <ul>
+          <li>Habitudes et routines à volonté</li>
+          <li>Le blocage des apps pendant les sessions</li>
+          <li>Les 13 lieux et leurs lettres</li>
+          <li>4 ateliers et 24 pièces à fabriquer</li>
+          <li>Flammes, sons et tenues au grand complet</li>
+          <li>Tout votre historique, avec tendances et rythmes</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Premium est un abonnement, au mois ou à l’année, avec un essai gratuit de 7 jours pour les nouveaux abonnés éligibles. L’app affiche le prix avant l’achat.</p>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">🛡️</div>
-          <h3>Mode Forteresse</h3>
-          <p>Des sessions de concentration de 15 à 120 minutes, avec blocage d’apps facultatif. Il supprime la tentation au lieu de vous demander d’y résister.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔨</div>
-          <h3>La Forge</h3>
-          <p>Nouveauté de la version 2.0. Vos sessions de concentration forgent des reliques pour votre atelier, et Braise, un petit compagnon de flamme, travaille à l’enclume à vos côtés. Les habitudes terminées rapportent des Étincelles.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">⚡</div>
-          <h3>Étincelle de 2 min</h3>
-          <p>Difficile de démarrer ? Commencez par deux minutes. Quand elles sont écoulées, Focusmith vous propose de poursuivre avec une session complète.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔥</div>
-          <h3>Carte de chaleur et analyses</h3>
-          <p>Six mois de progrès en un coup d’œil, tendances de régularité, heures de concentration et classement des habitudes.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">📖</div>
-          <h3>Découvrez la science</h3>
-          <p>15 articles sur la formation des habitudes, l’attention et l’autorégulation, avec leurs références scientifiques originales.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🎁</div>
-          <h3>Gratuit pour commencer</h3>
-          <p>À partir de la version 2.0, trois habitudes, le minuteur de concentration, l’atelier de départ et les 15 articles sont gratuits. Premium ajoute les habitudes illimitées, le blocage d’apps, tous les royaumes et les graphiques détaillés, avec un essai gratuit de 7 jours pour les nouveaux abonnés éligibles.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔐</div>
-          <h3>Confidentiel par conception</h3>
-          <p>Pas de compte, pas de serveur, pas de pistage. Tout reste sur votre appareil.</p>
-        </article>
+<div class="band-well">
+  <div class="wrap help" id="help-fr">
+    <h2>Aide</h2>
+      <div class="help-group">
+        <h3>Les habitudes et la fenêtre</h3>
+        <div>
+          <details id="new-fr"><summary>Qu’est-ce qui a changé dans la version 3 ?</summary><p>Tout ce que vous aviez est toujours là : vos habitudes, votre historique, vos étincelles et vos reliques. Vos jours passés ont déjà allumé des carreaux, jusqu’à 28. L’onglet Analyses est devenu le Journal, avec Apprendre à côté, et Réglages s’ouvre avec la roue dentée, dans Aujourd’hui et dans le Journal.</p></details>
+          <details id="pane-fr"><summary>Comment allumer un carreau ?</summary><p>Cochez une habitude du jour, ou concentrez-vous au moins deux minutes. Ce qui vient en premier allume le carreau de la journée, et il reste allumé même si vous décochez ensuite l’habitude. Une journée n’allume jamais plus d’un carreau.</p></details>
+          <details id="missed-fr"><summary>J’ai manqué un jour. Qu’est-ce que j’ai perdu ?</summary><p>Rien dans la fenêtre : elle vous attend. Votre score sur 30 jours baisse un peu, et une habitude reprise après un jour manqué rapporte le double d’étincelles.</p></details>
+          <details id="pause-fr"><summary>Comment prendre quelques jours de pause ?</summary><p>Ouvrez une habitude et ajoutez un jour de pause, ou plusieurs : aujourd’hui, dans le passé ou jusqu’à 90 jours à l’avance, pour cette habitude ou pour toutes. Les jours de pause ne changent rien à votre score, et les rappels se taisent.</p></details>
+          <details id="reminder-fr"><summary>Je ne reçois pas mes rappels</summary><p>Vérifiez que les réglages de votre appareil autorisent les notifications de Focusmith et que l’habitude a bien un rappel. Un rappel se tait les jours où l’habitude est déjà faite ou en pause.</p></details>
+          <details id="widget-fr"><summary>Comment ajouter un widget ?</summary><p>Sur iPhone et iPad, touchez de manière prolongée une zone vide de l’écran d’accueil, touchez Modifier, puis Ajouter un widget (sous iOS 17, le bouton + en haut), et cherchez Focusmith. Sur Android, appuyez de manière prolongée sur un espace vide de l’écran d’accueil, appuyez sur Widgets et cherchez Focusmith.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Les sessions et le blocage des apps</h3>
+        <div>
+          <details id="blocked-fr"><summary>Des apps encore bloquées après une session ?</summary><p>Sur Android, ainsi que sur iPhone et iPad à partir de Focusmith 1.5.1, vos apps sont débloquées lorsque la durée de la session est écoulée, même si Focusmith est fermé (sur iPhone et iPad, l’extension Temps d’écran de Focusmith lève les blocages). Si une app est encore bloquée après une session, ou si vous utilisez une version antérieure sur iPhone ou iPad, ouvrez Focusmith et le blocage est levé aussitôt.</p></details>
+          <details id="stop-fr"><summary>Comment arrêter une session avant la fin ?</summary><p>Une session sans blocage s’arrête avec « Terminer ». Une session qui bloque des apps a une « Sortie de secours » : saisissez la phrase affichée ou attendez la fin du compte à rebours de 60 secondes, puis touchez « Déverrouiller maintenant ». Dans les deux cas, votre pièce garde les minutes déjà faites.</p></details>
+          <details id="needed-fr"><summary>Quelles apps ne faut-il jamais bloquer ?</summary><p>Les apps dont vous pourriez avoir besoin pour votre santé ou votre sécurité, comme les apps de dispositifs médicaux, de surveillance de la glycémie, de rappel de médicaments, d’urgence, de navigation, de VTC ou de messagerie. Le Mode Forteresse est une aide à la concentration, et non un outil de contrôle parental ou de sécurité.</p></details>
+          <details id="short-fr"><summary>Pourquoi ne puis-je pas bloquer d’apps pendant une session courte ?</summary><p>Le blocage demande une session d’au moins 15 minutes. Sur iPhone et iPad, c’est la durée la plus courte après laquelle Temps d’écran d’Apple peut débloquer les apps de lui-même.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Premium et vos données</h3>
+        <div>
+          <details id="cancel-fr"><summary>Comment résilier Premium ?</summary><p>Sur iPhone et iPad, ouvrez l’app Réglages, touchez votre nom, puis Abonnements. Sur Android, ouvrez l’app Google Play Store, appuyez sur l’icône de profil, puis sur Paiements et abonnements › Abonnements. Supprimer l’app ne résilie pas l’abonnement.</p></details>
+          <details id="restore-fr"><summary>Comment restaurer un achat ?</summary><p>Dans Focusmith, ouvrez Réglages et touchez « Restaurer les achats ». Votre appareil doit utiliser le même compte Apple ou Google que lors de l’achat.</p></details>
+          <details id="lapse-fr"><summary>Que reste-t-il quand Premium prend fin ?</summary><p>Tout ce que vous avez fait : vos habitudes, vos fenêtres, vos lettres, vos pièces forgées et vos tenues. Vous ne pouvez pas ajouter d’habitude tant que vous en avez trois ou plus, et le blocage des apps, les autres lieux et ateliers, les flammes et les sons de Premium et les pages plus anciennes de votre Journal sont verrouillés jusqu’à un nouvel abonnement.</p></details>
+          <details id="move-fr"><summary>Puis-je transférer mes données vers un nouvel appareil ?</summary><p>Vos données se trouvent uniquement sur votre appareil. Si vous configurez un nouvel iPhone ou iPad à partir d’une sauvegarde de l’ancien, les données de Focusmith suivent. Sur Android, elles ne font pas partie de la sauvegarde de Google : un nouveau téléphone repart en général de zéro.</p></details>
+        </div>
+      </div>
+    <div class="contact">
+      <div>
+        <h2>Écrivez-nous</h2>
+        <p>Une question, une idée ou un bug à signaler ? Une vraie personne lit chaque message et s’efforce de répondre sous deux ou trois jours.</p>
+      </div>
+      <p><a class="button" href="mailto:braniapps@gmail.com">Écrire à l’assistance</a><span>braniapps@gmail.com</span></p>
     </div>
   </div>
+</div>
+
 </section>
 
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Comment fonctionne le score</span>
-    <h2 class="sec-title">Quatre niveaux, sans chute brutale</h2>
-    <div class="levels">
-        <div class="lvl"><div class="nm">Excellent</div><div class="rg">90 %+</div><div class="un">régularité</div></div>
-        <div class="lvl"><div class="nm">Bon</div><div class="rg">70–89 %</div><div class="un">régularité</div></div>
-        <div class="lvl"><div class="nm">En progrès</div><div class="rg">50–69 %</div><div class="un">régularité</div></div>
-        <div class="lvl"><div class="nm">Débutant</div><div class="rg">&lt;50 %</div><div class="un">régularité</div></div>
+<section data-lang="it" id="italiano" lang="it" data-title="Focusmith: tracker di abitudini e timer per concentrarsi">
+
+<div class="opening">
+  <div class="opening-text">
+    <h1>Una cosa al giorno accende un vetro</h1>
+    <p>Focusmith è un tracker di abitudini e un timer per concentrarsi, su iPhone, iPad e Android. Sette vetri fanno una finestra, ogni nuovo luogo porta una lettera, e un giorno saltato non ti toglie niente.</p>
+    <p class="stores"><a class="button" href="https://apps.apple.com/app/focusmith/id6758998919">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.branicio.focusmith">Google Play</a></p>
+    <p><a class="plain" href="#help-it">Aiuto e contatti</a></p>
+  </div>
+  <div class="scene" data-window>
+    <div class="stage">
+      <svg viewBox="0 112 1997 970" aria-hidden="true" focusable="false">
+        <defs><clipPath id="it-pane-0"><path d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/></clipPath><clipPath id="it-pane-1"><path d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/></clipPath><clipPath id="it-pane-2"><path d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/></clipPath><clipPath id="it-pane-3"><path d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/></clipPath><clipPath id="it-pane-4"><path d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/></clipPath><clipPath id="it-pane-5"><path d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/></clipPath><clipPath id="it-pane-6"><path d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></clipPath></defs>
+        <image href="img/workshop.webp" width="1997" height="1293"/>
+        <g class="night"><g class="pane" clip-path="url(#it-pane-0)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#it-pane-1)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#it-pane-2)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#it-pane-3)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#it-pane-4)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#it-pane-5)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#it-pane-6)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="leads" fill="none" stroke="#261914" stroke-width="10.0"><circle cx="1363.0" cy="496.8" r="130.9"/><path d="M1428.5 383.4L1518.9 226.9M1494.0 496.8L1674.8 496.8M1428.5 610.2L1518.9 766.8M1297.6 610.2L1207.2 766.8M1232.1 496.8L1051.3 496.8M1297.6 383.4L1207.2 226.9"/></g><path class="flash" d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/><path class="flash" d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/><path class="flash" d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/><path class="flash" d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/><path class="flash" d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/><path class="flash" d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/><path class="flash" d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></g>
+        <rect class="dusk" y="112" width="1997" height="970"/>
+      </svg>
+      <button type="button" class="glass" aria-label="Accendi il prossimo vetro della finestra" data-days="Giorni: {n} su 7"></button>
+      <div aria-live="polite">
+        <p class="tag">Tocca la finestra. Un tocco, un giorno.</p>
+        <button type="button" class="tag post" hidden><img src="img/envelope.webp" width="58" height="40" alt=""><span>Sette giorni. Qualcuno ti ha scritto.<b>Apri la lettera</b></span></button>
+      </div>
     </div>
-    <p class="sec-intro" style="margin-top:22px">Votre score correspond au nombre de jours accomplis divisé par le nombre de jours éligibles sur les 30 derniers jours — les jours de pause étant entièrement retirés du dénominateur.</p>
+    <dialog class="letter" aria-label="Il faro">
+      <img src="img/windows/lighthouse.webp" width="96" height="96" alt="">
+        <p>Cara fucina,</p>
+        <p>un faro fa una cosa sola. Non corre dietro alle navi e non guarda la luce degli altri. Gira, e tanto basta per riportare la gente a casa.</p>
+        <p>Ieri notte ho spento la mia lampada un minuto, per guardare la tua.</p>
+        <p>Questo cappello da pioggia ha passato venti inverni quassù. La tua fiamma resterà all’asciutto. Mi dicono che è importante.</p>
+      <p class="sender">Tomas, il guardiano del faro</p>
+      <form method="dialog"><button class="button">Chiudi</button></form>
+    </dialog>
   </div>
-</section>
+</div>
 
-<section class="band">
+<div class="band-page">
   <div class="wrap">
-    <p class="q">Aucune série à briser. <em>Ni culpabilité, ni gadgets.</em></p>
-    <small>C’est tout le principe.</small>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Aide sur le Mode Forteresse</span>
-    <h2 class="sec-title">Mettre fin à une session de concentration</h2>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">🔓</div>
-          <h3>Des apps encore bloquées après une session ?</h3>
-          <p>Sur Android, ainsi que sur iPhone et iPad à partir de Focusmith 1.5.1, vos apps sont débloquées lorsque la durée de la session est écoulée, même si Focusmith est fermé (sur iPhone et iPad, l’extension Temps d’écran de Focusmith lève les blocages). Si une app est encore bloquée après une session, ou si vous utilisez une version antérieure sur iPhone ou iPad, ouvrez Focusmith et le blocage est levé aussitôt.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🚪</div>
-          <h3>Besoin d’arrêter avant la fin ?</h3>
-          <p>Touchez « Sortie de secours » pendant une session, puis saisissez la phrase affichée ou patientez jusqu’à la fin du compte à rebours de 60 secondes, et touchez « Déverrouiller maintenant ». La session prend fin et vos apps sont débloquées.</p>
-        </article>
-
-        <article class="feature wide">
-          <div class="badge">⚠️</div>
-          <h3>Gardez accessibles les apps dont vous pourriez avoir besoin</h3>
-          <p>Ne bloquez pas les apps dont vous pourriez avoir besoin pour votre santé ou votre sécurité, comme les apps de dispositifs médicaux, de surveillance de la glycémie, de rappel de médicaments, d’urgence, de navigation, de VTC ou de messagerie. Le Mode Forteresse est une aide à la concentration, et non un outil de contrôle parental ou de sécurité.</p>
-        </article>
+    <h2>Una piccola cosa al giorno, e una finestra dove si vede</h2>
+    <p class="lead">La maggior parte delle app per le abitudini conta le serie, ed è proprio quando la serie si interrompe che si molla. Qui un vetro acceso resta acceso. Spunta un’abitudine o concentrati per due minuti, e la giornata conta.</p>
+    <div class="tour">
+      <figure class="tour-session"><img src="img/it/session.webp" width="440" height="694" loading="lazy" alt="Una sessione in corso: il tempo che manca, una clessidra che prende forma sull’incudine e Brace lì accanto."></figure>
+      <div class="tour-focus">
+        <h3>Concentrati e crea qualcosa</h3>
+        <p>Gira la ghiera, da 2 minuti a 2 ore. Mentre lavori, sull’incudine prende forma un pezzo, e tre colpi di martello lo finiscono. Con Premium, la Modalità Fortezza blocca le app che scegli fino alla fine della sessione.</p>
+      </div>
+      <div class="tour-widgets">
+        <img src="img/it/widgets.webp" width="364" height="362" loading="lazy" alt="Tre widget con la finestra rotonda e le abitudini che restano da fare oggi.">
+        <div>
+          <h3>Sulla schermata Home</h3>
+          <p>Guarda la tua finestra senza aprire l’app, e spunta un’abitudine direttamente da lì. Quando una sessione è in corso, sulla schermata di blocco vedi il tempo che manca.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="support">
-  <div class="wrap">
-    <span class="eyebrow">Besoin d’un coup de main ?</span>
-    <h2 class="sec-title">Nous sommes là pour vous aider</h2>
-    <p class="sec-intro">Une question, une suggestion ou un bug à signaler ? Écrivez-nous : une vraie personne vous lira.</p>
-    <a class="cta" href="mailto:braniapps@gmail.com">✉️ Écrire à l’assistance</a>
-    <p class="respond">braniapps@gmail.com · nous nous efforçons de répondre sous deux ou trois jours</p>
-  </div>
-</section>
-
-</section>
-
-<section data-lang="it" id="italiano" lang="it">
-
-<section class="hero">
-  <div class="wrap">
-    <img src="app-icon.png" alt="Focusmith" class="hero-icon">
-    <h1>Focusmith</h1>
-    <p class="lede">Forgia abitudini durature.</p>
-    <p class="sub">Costruisci una costanza reale con il monitoraggio delle abitudini basato sulla scienza, sessioni di concentrazione profonda e blocco delle distrazioni, senza nessuna serie da difendere.</p>
-    <div class="chips">
-        <span class="chip">🚫 Niente pubblicità, mai</span>
-        <span class="chip">📵 Nessun tracciamento</span>
-        <span class="chip">🔒 Dati solo sul dispositivo</span>
-        <span class="chip">🧪 15 articoli scientifici</span>
+    <div class="tour-journal">
+      <div>
+        <h3>La tua settimana in una lettera</h3>
+        <p>Il Diario conserva i tuoi giorni. Ogni settimana Brace scrive quanto tempo hai dedicato alla concentrazione, qual è stata l’abitudine più frequente e dove hai ripreso dopo un giorno saltato.</p>
+        <dl>
+          <div><dt>Brace</dt><dd>Il tuo piccolo fuoco lavora accanto a te e indossa quello che guadagni: un cappuccio di ghianda, una barchetta di carta, una corona di fiori.</dd></div>
+          <div><dt>La scienza, con le fonti</dt><dd>17 articoli brevi su abitudini, attenzione e riposo, con i link agli studi. Sono tutti gratis.</dd></div>
+          <div><dt>Privacy sul serio</dt><dd>Nessun account, nessuna pubblicità, nessun tracker. Quello che inserisci resta sul tuo dispositivo.</dd></div>
+        </dl>
+      </div>
+      <img src="img/it/letter.webp" width="404" height="401" loading="lazy" alt="La lettera di Brace sulla settimana scorsa, nel Diario.">
     </div>
   </div>
-</section>
+</div>
 
-<section>
+<div class="band-night">
   <div class="wrap">
-    <span class="eyebrow">Cosa fa Focusmith</span>
-    <h2 class="sec-title">Una costanza che puoi mantenere davvero</h2>
-    <p class="sec-intro">La maggior parte delle app per le abitudini conta le serie, ed è proprio quando la serie si interrompe che si molla. Focusmith invece valuta gli ultimi 30 giorni: un giorno saltato costa qualche punto, mai tutto.</p>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">📊</div>
-          <h3>Costanza, non serie</h3>
-          <p>Un punteggio mobile sugli ultimi 30 giorni che riflette come stai andando davvero. Salti un giorno? Scende di poco. Non torna mai a zero.</p>
-        </article>
+    <h2>Tredici luoghi, tredici lettere</h2>
+    <p class="lead">Una finestra completata ti mostra un luogo della valle, e qualcuno che ci abita ti scrive. I primi tre luoghi sono nell’app gratuita, gli altri arrivano con Premium.</p>
+    <ul class="album">
+        <li><img src="img/windows/village.webp" width="160" height="160" loading="lazy" alt=""><b>Borgo Focolare</b><span>Gratis</span></li>
+        <li><img src="img/windows/watermill.webp" width="160" height="160" loading="lazy" alt=""><b>Il mulino ad acqua</b><span>Gratis</span></li>
+        <li><img src="img/windows/orchard.webp" width="160" height="160" loading="lazy" alt=""><b>Il frutteto</b><span>Gratis</span></li>
+        <li><img src="img/windows/bridge.webp" width="160" height="160" loading="lazy" alt=""><b>Il ponte di pietra</b></li>
+        <li><img src="img/windows/forest.webp" width="160" height="160" loading="lazy" alt=""><b>Il bosco di pini</b></li>
+        <li><img src="img/windows/pass.webp" width="160" height="160" loading="lazy" alt=""><b>Il passo di montagna</b></li>
+        <li><img src="img/windows/lake.webp" width="160" height="160" loading="lazy" alt=""><b>Il lago quieto</b></li>
+        <li><img src="img/windows/lighthouse.webp" width="160" height="160" loading="lazy" alt=""><b>Il faro</b></li>
+        <li><img src="img/windows/greenhouse.webp" width="160" height="160" loading="lazy" alt=""><b>Il giardino di vetro</b></li>
+        <li><img src="img/windows/observatory.webp" width="160" height="160" loading="lazy" alt=""><b>La torre delle stelle</b></li>
+        <li><img src="img/windows/rooftops.webp" width="160" height="160" loading="lazy" alt=""><b>I tetti sotto la neve</b></li>
+        <li><img src="img/windows/aurora.webp" width="160" height="160" loading="lazy" alt=""><b>L’aurora boreale</b></li>
+        <li><img src="img/windows/sunrise.webp" width="160" height="160" loading="lazy" alt=""><b>Alba sulla valle</b></li>
+    </ul>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">⏸️</div>
-          <h3>Giorni di pausa</h3>
-          <p>Malattia, un viaggio o semplicemente bisogno di riposo? Segna un giorno di pausa ed esce del tutto dal tuo punteggio: non conta come giorno saltato.</p>
-        </article>
+<div class="band-page">
+  <div class="wrap score">
+    <div>
+      <h2>Un punteggio che perdona</h2>
+      <p class="lead">Conta i giorni in cui hai fatto un’abitudine tra quelli in cui era in programma, negli ultimi 30. Un giorno saltato costa qualche punto, mai tutto. I giorni di pausa per viaggio, malattia o riposo restano fuori dal conto, e puoi programmarli in anticipo.</p>
+    </div>
+    <ul class="levels">
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="147.0 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Eccellente</b><span>90% o più</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="127.4 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Buono</b><span>dal 70 all’89%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="94.8 163.4" transform="rotate(-90 32 32)"/></svg><div><b>In crescita</b><span>dal 50 al 69%</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="45.7 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Agli inizi</b><span>dallo 0 al 49%</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <h2>L’app gratuita è già completa</h2>
+    <div class="plans">
+      <div class="plan free">
+        <h3>Gratis</h3>
+        <ul>
+          <li>3 abitudini</li>
+          <li>Il timer per concentrarsi, da 2 minuti a 2 ore, con 1 routine</li>
+          <li>Tutti i widget</li>
+          <li>I primi 3 luoghi della valle, con le loro lettere</li>
+          <li>La bottega Focolare e Casa con i suoi 6 pezzi</li>
+          <li>Questa settimana e la scorsa nel Diario</li>
+          <li>Tutti i 17 articoli</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <ul>
+          <li>Tutte le abitudini e routine che vuoi</li>
+          <li>Blocco delle app mentre ti concentri</li>
+          <li>Tutti i 13 luoghi e le loro lettere</li>
+          <li>4 botteghe con 24 pezzi</li>
+          <li>Tutte le fiamme, i suoni e gli accessori</li>
+          <li>Tutta la tua storia, con tendenze e ritmi</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Premium è un abbonamento, mensile o annuale, con una prova gratuita di 7 giorni per i nuovi abbonati idonei. L’app mostra il prezzo prima dell’acquisto.</p>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">🛡️</div>
-          <h3>Modalità Fortezza</h3>
-          <p>Sessioni di concentrazione da 15 a 120 minuti con blocco delle app facoltativo. Elimina la tentazione invece di chiederti di resisterle.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔨</div>
-          <h3>La Fucina</h3>
-          <p>Novità della versione 2.0. Le tue sessioni di concentrazione forgiano reliquie per la tua bottega, e Brace, un piccolo compagno di fiamma, lavora all’incudine accanto a te. Le abitudini completate fanno guadagnare Scintille.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">⚡</div>
-          <h3>Scintilla da 2 min</h3>
-          <p>Difficile iniziare? Parti con due minuti. Quando finiscono, Focusmith ti propone di proseguire con una sessione completa.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔥</div>
-          <h3>Mappa di calore e analisi</h3>
-          <p>Sei mesi di progressi a colpo d’occhio, andamento della costanza, ore di concentrazione e classifica delle abitudini.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">📖</div>
-          <h3>Scopri la scienza</h3>
-          <p>15 articoli su formazione delle abitudini, attenzione e autoregolazione, con i riferimenti scientifici originali.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🎁</div>
-          <h3>Gratis per iniziare</h3>
-          <p>Dalla versione 2.0, tre abitudini, il timer di concentrazione, la bottega iniziale e tutti i 15 articoli sono gratuiti. Premium aggiunge abitudini illimitate, il blocco delle app, tutti i regni e i grafici dettagliati, con una prova gratuita di 7 giorni per i nuovi abbonati idonei.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔐</div>
-          <h3>Privacy per principio</h3>
-          <p>Nessun account, nessun server, nessun tracciamento. Tutto resta sul tuo dispositivo.</p>
-        </article>
+<div class="band-well">
+  <div class="wrap help" id="help-it">
+    <h2>Aiuto</h2>
+      <div class="help-group">
+        <h3>Le abitudini e la finestra</h3>
+        <div>
+          <details id="new-it"><summary>Che cosa è cambiato nella versione 3?</summary><p>C’è ancora tutto quello che avevi: le tue abitudini, la tua storia, le tue Scintille e le tue reliquie. I tuoi giorni passati hanno già acceso dei vetri, fino a 28. Analisi ora si chiama Diario, con Impara accanto, e le Impostazioni si aprono dall’ingranaggio in Oggi e nel Diario.</p></details>
+          <details id="pane-it"><summary>Come si accende un vetro?</summary><p>Spunta un’abitudine oggi, oppure concentrati per almeno due minuti. La prima di queste cose che fai in un giorno accende il vetro di quel giorno, che resta acceso anche se poi togli la spunta. Un giorno accende al massimo un vetro.</p></details>
+          <details id="missed-it"><summary>Ho saltato un giorno. Che cosa ho perso?</summary><p>Nella finestra niente: ti aspetta. Il punteggio degli ultimi 30 giorni scende un po’, e un’abitudine che riprendi dopo un giorno saltato ti dà il doppio delle Scintille.</p></details>
+          <details id="pause-it"><summary>Come faccio a prendermi una pausa?</summary><p>Apri un’abitudine e aggiungi una pausa: un giorno o più, oggi, nel passato o fino a 90 giorni in anticipo, per quell’abitudine o per tutte. I giorni di pausa non toccano il punteggio, e i promemoria restano in silenzio.</p></details>
+          <details id="reminder-it"><summary>I promemoria non arrivano</summary><p>Controlla che le impostazioni del dispositivo consentano le notifiche di Focusmith e che l’abitudine abbia un promemoria. Un promemoria resta in silenzio nei giorni in cui l’abitudine è già fatta o è in pausa.</p></details>
+          <details id="widget-it"><summary>Come si aggiunge un widget?</summary><p>Su iPhone e iPad, tieni premuto uno spazio vuoto della schermata Home, tocca Modifica, poi Aggiungi widget (su iOS 17, il pulsante + in alto), e cerca Focusmith. Su Android, tieni premuto uno spazio vuoto della schermata Home, tocca Widget e cerca Focusmith.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Sessioni e blocco delle app</h3>
+        <div>
+          <details id="blocked-it"><summary>App ancora bloccate dopo una sessione?</summary><p>Su Android, e su iPhone e iPad a partire da Focusmith 1.5.1, le tue app vengono sbloccate allo scadere del tempo della sessione, anche se Focusmith è chiuso (su iPhone e iPad, l’estensione Tempo di utilizzo di Focusmith rimuove i blocchi). Se un’app resta bloccata dopo una sessione, o se usi una versione precedente su iPhone o iPad, apri Focusmith e il blocco viene rimosso subito.</p></details>
+          <details id="stop-it"><summary>Come termino una sessione in anticipo?</summary><p>Una sessione che non blocca app si chiude con Termina. Una sessione che blocca delle app ha l’Uscita di emergenza: digita la frase mostrata o attendi la fine del conto alla rovescia di 60 secondi, e tocca Sblocca ora. In entrambi i casi, i minuti di concentrazione restano nel tuo pezzo.</p></details>
+          <details id="needed-it"><summary>Quali app non dovrei mai bloccare?</summary><p>Tutte le app che potrebbero servirti per la tua salute o la tua sicurezza, come le app per dispositivi medici, monitoraggio della glicemia, promemoria dei farmaci, emergenze, navigazione, prenotazione di corse o messaggistica. La Modalità Fortezza è un aiuto alla concentrazione, non uno strumento di controllo parentale o di sicurezza.</p></details>
+          <details id="short-it"><summary>Perché in una sessione breve non posso bloccare le app?</summary><p>Per il blocco serve una sessione di almeno 15 minuti. Su iPhone e iPad è il tempo minimo dopo il quale Tempo di utilizzo di Apple può riaprire le app da solo.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Premium e i tuoi dati</h3>
+        <div>
+          <details id="cancel-it"><summary>Come disdico Premium?</summary><p>Su iPhone e iPad, apri l’app Impostazioni, tocca il tuo nome, poi Abbonamenti. Su Android, apri l’app Google Play Store, tocca l’icona del profilo, poi Pagamenti e abbonamenti › Abbonamenti. Se elimini l’app, l’abbonamento non viene annullato.</p></details>
+          <details id="restore-it"><summary>Come ripristino un acquisto?</summary><p>Apri le Impostazioni di Focusmith e tocca Ripristina acquisti, con lo stesso Apple Account o Account Google che hai usato per l’acquisto.</p></details>
+          <details id="lapse-it"><summary>Che cosa resta quando Premium finisce?</summary><p>Tutto quello che hai creato: abitudini, finestre, lettere, pezzi e accessori. Non puoi aggiungere un’abitudine finché ne hai tre o più, e il blocco delle app, gli altri luoghi, le altre botteghe, le fiamme e i suoni di Premium e le pagine più vecchie del Diario restano chiusi finché non ti abboni di nuovo.</p></details>
+          <details id="move-it"><summary>Posso trasferire i miei dati su un nuovo dispositivo?</summary><p>I tuoi dati si trovano solo sul tuo dispositivo. Se configuri un nuovo iPhone o iPad da un backup di quello vecchio, arrivano anche i dati di Focusmith. Su Android non fanno parte del backup di Google, quindi un telefono nuovo di solito riparte da zero.</p></details>
+        </div>
+      </div>
+    <div class="contact">
+      <div>
+        <h2>Scrivici</h2>
+        <p>Domande, idee o un bug da segnalare: ogni messaggio lo legge una persona in carne e ossa, che cerca di rispondere entro un paio di giorni.</p>
+      </div>
+      <p><a class="button" href="mailto:braniapps@gmail.com">Scrivi al supporto</a><span>braniapps@gmail.com</span></p>
     </div>
   </div>
+</div>
+
 </section>
 
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Come funziona il punteggio</span>
-    <h2 class="sec-title">Quattro livelli, nessun precipizio</h2>
-    <div class="levels">
-        <div class="lvl"><div class="nm">Eccellente</div><div class="rg">90%+</div><div class="un">costanza</div></div>
-        <div class="lvl"><div class="nm">Buono</div><div class="rg">70–89%</div><div class="un">costanza</div></div>
-        <div class="lvl"><div class="nm">In crescita</div><div class="rg">50–69%</div><div class="un">costanza</div></div>
-        <div class="lvl"><div class="nm">Agli inizi</div><div class="rg">&lt;50%</div><div class="un">costanza</div></div>
+<section data-lang="de" id="deutsch" lang="de" data-title="Focusmith: Habit-Tracker und Fokus-Timer">
+
+<div class="opening">
+  <div class="opening-text">
+    <h1>Jeder gute Tag macht ein Licht an</h1>
+    <p>Focusmith ist ein Habit-Tracker und Fokus-Timer für iPhone, iPad und Android. Sieben leuchtende Scheiben ergeben ein Fenster ins Tal, jeder neue Ort bringt einen Brief, und ein verpasster Tag nimmt dir nichts weg.</p>
+    <p class="stores"><a class="button" href="https://apps.apple.com/app/focusmith/id6758998919">App Store</a><a class="button" href="https://play.google.com/store/apps/details?id=com.branicio.focusmith">Google Play</a></p>
+    <p><a class="plain" href="#help-de">Hilfe und Kontakt</a></p>
+  </div>
+  <div class="scene" data-window>
+    <div class="stage">
+      <svg viewBox="0 112 1997 970" aria-hidden="true" focusable="false">
+        <defs><clipPath id="de-pane-0"><path d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/></clipPath><clipPath id="de-pane-1"><path d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/></clipPath><clipPath id="de-pane-2"><path d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/></clipPath><clipPath id="de-pane-3"><path d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/></clipPath><clipPath id="de-pane-4"><path d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/></clipPath><clipPath id="de-pane-5"><path d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/></clipPath><clipPath id="de-pane-6"><path d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></clipPath></defs>
+        <image href="img/workshop.webp" width="1997" height="1293"/>
+        <g class="night"><g class="pane" clip-path="url(#de-pane-0)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#de-pane-1)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#de-pane-2)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#de-pane-3)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#de-pane-4)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#de-pane-5)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="pane" clip-path="url(#de-pane-6)"><image href="img/frost.webp" x="1005.6" y="139.4" width="715.0" height="715.0"/></g><g class="leads" fill="none" stroke="#261914" stroke-width="10.0"><circle cx="1363.0" cy="496.8" r="130.9"/><path d="M1428.5 383.4L1518.9 226.9M1494.0 496.8L1674.8 496.8M1428.5 610.2L1518.9 766.8M1297.6 610.2L1207.2 766.8M1232.1 496.8L1051.3 496.8M1297.6 383.4L1207.2 226.9"/></g><path class="flash" d="M1207.2 226.9A311.8 311.8 0 0 1 1518.9 226.9L1428.5 383.4A130.9 130.9 0 0 0 1297.6 383.4Z"/><path class="flash" d="M1518.9 226.9A311.8 311.8 0 0 1 1674.8 496.8L1494.0 496.8A130.9 130.9 0 0 0 1428.5 383.4Z"/><path class="flash" d="M1674.8 496.8A311.8 311.8 0 0 1 1518.9 766.8L1428.5 610.2A130.9 130.9 0 0 0 1494.0 496.8Z"/><path class="flash" d="M1518.9 766.8A311.8 311.8 0 0 1 1207.2 766.8L1297.6 610.2A130.9 130.9 0 0 0 1428.5 610.2Z"/><path class="flash" d="M1207.2 766.8A311.8 311.8 0 0 1 1051.3 496.8L1232.1 496.8A130.9 130.9 0 0 0 1297.6 610.2Z"/><path class="flash" d="M1051.3 496.8A311.8 311.8 0 0 1 1207.2 226.9L1297.6 383.4A130.9 130.9 0 0 0 1232.1 496.8Z"/><path class="flash" d="M1494.0 496.8A130.9 130.9 0 1 1 1232.1 496.8A130.9 130.9 0 1 1 1494.0 496.8Z"/></g>
+        <rect class="dusk" y="112" width="1997" height="970"/>
+      </svg>
+      <button type="button" class="glass" aria-label="Die nächste Scheibe im Fenster zum Leuchten bringen" data-days="{n} von 7 Tagen"></button>
+      <div aria-live="polite">
+        <p class="tag">Tipp ans Fenster. Jedes Mal ein Tag.</p>
+        <button type="button" class="tag post" hidden><img src="img/envelope.webp" width="58" height="40" alt=""><span>Sieben Tage. Jemand hat dir geschrieben.<b>Brief öffnen</b></span></button>
+      </div>
     </div>
-    <p class="sec-intro" style="margin-top:22px">Il tuo punteggio è il numero di giorni completati diviso per i giorni validi degli ultimi 30, con i giorni di pausa esclusi del tutto dal denominatore.</p>
+    <dialog class="letter" aria-label="Der Leuchtturm">
+      <img src="img/windows/lighthouse.webp" width="96" height="96" alt="">
+        <p>Liebe Schmiede,</p>
+        <p>ein Leuchtturm tut nur eine Sache. Er läuft den Schiffen nicht hinterher, und er schaut nicht auf das Licht der anderen. Er dreht sein Licht, und das genügt, damit alle nach Hause finden.</p>
+        <p>Gestern Nacht habe ich meine Lampe für eine Minute ausgemacht, um mir dein Licht anzusehen.</p>
+        <p>Der Südwester hat hier draußen zwanzig Winter überstanden. Damit bleibt deine Flamme trocken. Das soll wichtig sein.</p>
+      <p class="sender">Tomas, der Leuchtturmwärter</p>
+      <form method="dialog"><button class="button">Schließen</button></form>
+    </dialog>
   </div>
-</section>
+</div>
 
-<section class="band">
+<div class="band-page">
   <div class="wrap">
-    <p class="q">Nessuna serie da interrompere. <em>Niente sensi di colpa, niente trucchi.</em></p>
-    <small>Tutto qui.</small>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Guida alla Modalità Fortezza</span>
-    <h2 class="sec-title">Terminare una sessione di concentrazione</h2>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">🔓</div>
-          <h3>App ancora bloccate dopo una sessione?</h3>
-          <p>Su Android, e su iPhone e iPad a partire da Focusmith 1.5.1, le tue app vengono sbloccate allo scadere del tempo della sessione, anche se Focusmith è chiusa (su iPhone e iPad, l’estensione Tempo di utilizzo di Focusmith rimuove i blocchi). Se un’app resta bloccata dopo una sessione, o se usi una versione precedente su iPhone o iPad, apri Focusmith e il blocco viene rimosso subito.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🚪</div>
-          <h3>Devi interrompere prima?</h3>
-          <p>Durante una sessione, tocca Uscita di emergenza, poi digita la frase mostrata o attendi la fine del conto alla rovescia di 60 secondi, e tocca Sblocca ora. La sessione termina e le tue app vengono sbloccate.</p>
-        </article>
-
-        <article class="feature wide">
-          <div class="badge">⚠️</div>
-          <h3>Lascia libere le app che potrebbero servirti</h3>
-          <p>Non bloccare le app che potrebbero servirti per la tua salute o la tua sicurezza, come le app per dispositivi medici, monitoraggio della glicemia, promemoria dei farmaci, emergenze, navigazione, prenotazione di corse o messaggistica. La Modalità Fortezza è un aiuto alla concentrazione, non uno strumento di controllo parentale o di sicurezza.</p>
-        </article>
+    <h2>Eine Kleinigkeit am Tag, und du siehst sie leuchten</h2>
+    <p class="lead">Die meisten Habit-Tracker zählen Serien, und wenn eine Serie reißt, geben viele auf. Hier gilt: Was einmal leuchtet, leuchtet weiter. Hak eine Gewohnheit ab oder fokussiere dich zwei Minuten lang, und der Tag zählt.</p>
+    <div class="tour">
+      <figure class="tour-session"><img src="img/de/session.webp" width="440" height="694" loading="lazy" alt="Eine laufende Session: die Restzeit, auf dem Amboss eine Sanduhr, die Gestalt annimmt, und daneben Ember."></figure>
+      <div class="tour-focus">
+        <h3>Fokus zum Anfassen</h3>
+        <p>Dreh am Regler, von 2 Minuten bis 2 Stunden. Während du arbeitest, entsteht auf dem Amboss ein Stück für deine Werkstatt, und drei Hammerschläge machen es fertig. Mit Premium sperrt der Festungsmodus die Apps, die du auswählst, bis die Session endet.</p>
+      </div>
+      <div class="tour-widgets">
+        <img src="img/de/widgets.webp" width="364" height="362" loading="lazy" alt="Drei Widgets mit dem runden Fenster und den Gewohnheiten, die heute noch offen sind.">
+        <div>
+          <h3>Direkt auf dem Startbildschirm</h3>
+          <p>Wirf einen Blick auf dein Fenster, ohne die App zu öffnen, und hak eine Gewohnheit gleich dort ab. Wie lange deine Session noch läuft, steht auf dem Sperrbildschirm.</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="support">
-  <div class="wrap">
-    <span class="eyebrow">Ti serve una mano?</span>
-    <h2 class="sec-title">Siamo qui per aiutarti</h2>
-    <p class="sec-intro">Domande, suggerimenti o un bug da segnalare: scrivici e a leggere il messaggio sarà una persona in carne e ossa.</p>
-    <a class="cta" href="mailto:braniapps@gmail.com">✉️ Scrivi al supporto</a>
-    <p class="respond">braniapps@gmail.com · di solito rispondiamo entro un paio di giorni</p>
-  </div>
-</section>
-
-</section>
-
-<section data-lang="de" id="deutsch" lang="de">
-
-<section class="hero">
-  <div class="wrap">
-    <img src="app-icon.png" alt="Focusmith" class="hero-icon">
-    <h1>Focusmith</h1>
-    <p class="lede">Schmiede Gewohnheiten, die bleiben.</p>
-    <p class="sub">Baue echte Konstanz auf: Verfolge deine Gewohnheiten wissenschaftlich fundiert, arbeite in Fokus-Sessions tief konzentriert und sperre Ablenkungen aus – ganz ohne Serie, die du schützen musst.</p>
-    <div class="chips">
-        <span class="chip">🚫 Niemals Werbung</span>
-        <span class="chip">📵 Kein Tracking</span>
-        <span class="chip">🔒 Daten bleiben auf dem Gerät</span>
-        <span class="chip">🧪 15 Wissenschaftsartikel</span>
+    <div class="tour-journal">
+      <div>
+        <h3>Ein Brief über deine Woche</h3>
+        <p>Das Tagebuch bewahrt deine Tage. Jede Woche schreibt Ember auf, wie lange du bei der Sache warst, welche Gewohnheit am häufigsten drankam und wo du nach einem Aussetzer wieder eingestiegen bist.</p>
+        <dl>
+          <div><dt>Ember</dt><dd>Dein kleines Feuer arbeitet neben dir und trägt, was du dir verdienst: ein Eichelhütchen, ein Papierboot, einen Blumenkranz.</dd></div>
+          <div><dt>Wissenschaft mit Quellen</dt><dd>17 kurze Artikel über Gewohnheiten, Aufmerksamkeit und Erholung, mit Links zu den Studien. Alle kostenlos.</dd></div>
+          <div><dt>Privat von Anfang an</dt><dd>Kein Konto, keine Werbung, kein Tracking. Was du einträgst, bleibt auf deinem Gerät.</dd></div>
+        </dl>
+      </div>
+      <img src="img/de/letter.webp" width="404" height="401" loading="lazy" alt="Embers Brief über die letzte Woche im Tagebuch.">
     </div>
   </div>
-</section>
+</div>
 
-<section>
+<div class="band-night">
   <div class="wrap">
-    <span class="eyebrow">Was Focusmith kann</span>
-    <h2 class="sec-title">Konstanz, die du wirklich durchhältst</h2>
-    <p class="sec-intro">Die meisten Gewohnheits-Apps zählen Serien – und wenn eine Serie reißt, geben viele auf. Focusmith bewertet stattdessen die letzten 30 Tage: Ein verpasster Tag kostet ein paar Punkte, nie alles.</p>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">📊</div>
-          <h3>Konstanz statt Serien</h3>
-          <p>Ein gleitender 30-Tage-Konstanzwert, der zeigt, wie es bei dir wirklich läuft. Verpasst du einen Tag, sinkt er ein wenig. Auf null fällt er nie zurück.</p>
-        </article>
+    <h2>Dreizehn Orte, dreizehn Briefe</h2>
+    <p class="lead">Ein fertiges Fenster zeigt dir einen Ort im Tal, und jemand von dort schreibt dir. Die ersten drei Orte sind kostenlos dabei, die anderen kommen mit Premium dazu.</p>
+    <ul class="album">
+        <li><img src="img/windows/village.webp" width="160" height="160" loading="lazy" alt=""><b>Das Dorf Herdheim</b><span>Kostenlos</span></li>
+        <li><img src="img/windows/watermill.webp" width="160" height="160" loading="lazy" alt=""><b>Die Wassermühle</b><span>Kostenlos</span></li>
+        <li><img src="img/windows/orchard.webp" width="160" height="160" loading="lazy" alt=""><b>Der Obstgarten</b><span>Kostenlos</span></li>
+        <li><img src="img/windows/bridge.webp" width="160" height="160" loading="lazy" alt=""><b>Die Steinbrücke</b></li>
+        <li><img src="img/windows/forest.webp" width="160" height="160" loading="lazy" alt=""><b>Der Kiefernwald</b></li>
+        <li><img src="img/windows/pass.webp" width="160" height="160" loading="lazy" alt=""><b>Der Bergpass</b></li>
+        <li><img src="img/windows/lake.webp" width="160" height="160" loading="lazy" alt=""><b>Der stille See</b></li>
+        <li><img src="img/windows/lighthouse.webp" width="160" height="160" loading="lazy" alt=""><b>Der Leuchtturm</b></li>
+        <li><img src="img/windows/greenhouse.webp" width="160" height="160" loading="lazy" alt=""><b>Der gläserne Garten</b></li>
+        <li><img src="img/windows/observatory.webp" width="160" height="160" loading="lazy" alt=""><b>Der Sternenturm</b></li>
+        <li><img src="img/windows/rooftops.webp" width="160" height="160" loading="lazy" alt=""><b>Die Dächer im Schnee</b></li>
+        <li><img src="img/windows/aurora.webp" width="160" height="160" loading="lazy" alt=""><b>Das Nordlicht</b></li>
+        <li><img src="img/windows/sunrise.webp" width="160" height="160" loading="lazy" alt=""><b>Sonnenaufgang überm Tal</b></li>
+    </ul>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">⏸️</div>
-          <h3>Pausentage</h3>
-          <p>Krank, auf Reisen oder brauchst du einfach mal Ruhe? Markiere einen Pausentag – er fällt komplett aus deinem Wert heraus und zählt nicht als verpasster Tag.</p>
-        </article>
+<div class="band-page">
+  <div class="wrap score">
+    <div>
+      <h2>Ein Konstanzwert, der verzeiht</h2>
+      <p class="lead">Er zeigt, an wie vielen der geplanten Tage du eine Gewohnheit erledigt hast, gerechnet über die letzten 30 Tage. Ein verpasster Tag kostet ein paar Punkte, nie alles. Pausentage für Reisen, Krankheit oder Erholung zählen nicht mit, und du kannst sie im Voraus planen.</p>
+    </div>
+    <ul class="levels">
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="147.0 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Ausgezeichnet</b><span>ab 90 %</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="127.4 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Gut</b><span>70 bis 89 %</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="94.8 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Im Aufbau</b><span>50 bis 69 %</span></div></li>
+        <li><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle class="ring-well" cx="32" cy="32" r="26"/><circle class="ring-fill" cx="32" cy="32" r="26" stroke-dasharray="45.7 163.4" transform="rotate(-90 32 32)"/></svg><div><b>Am Anfang</b><span>0 bis 49 %</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <h2>Auch ohne Premium eine ganze App</h2>
+    <div class="plans">
+      <div class="plan free">
+        <h3>Kostenlos</h3>
+        <ul>
+          <li>3 Gewohnheiten</li>
+          <li>Der Fokus-Timer, von 2 Minuten bis 2 Stunden, mit 1 Routine</li>
+          <li>Alle Widgets</li>
+          <li>Die ersten 3 Orte im Tal mit ihren Briefen</li>
+          <li>Die Werkstatt Herd &amp; Heim mit ihren 6 Stücken</li>
+          <li>Diese und die letzte Woche im Tagebuch</li>
+          <li>Alle 17 Artikel</li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <h3>Premium</h3>
+        <ul>
+          <li>Beliebig viele Gewohnheiten und Routinen</li>
+          <li>App-Sperre während der Sessions</li>
+          <li>Alle 13 Orte und ihre Briefe</li>
+          <li>4 Werkstätten mit 24 Stücken</li>
+          <li>Jede Flamme, jeder Klang, jedes Outfit</li>
+          <li>Dein ganzer Verlauf, mit Trends und Mustern</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Premium ist ein Abo, monatlich oder jährlich, mit einer 7-tägigen kostenlosen Testphase für berechtigte Neukundinnen und Neukunden. Den Preis zeigt dir die App vor dem Kauf.</p>
+  </div>
+</div>
 
-        <article class="feature">
-          <div class="badge">🛡️</div>
-          <h3>Festungsmodus</h3>
-          <p>Fokus-Sessions von 15 bis 120 Minuten mit optionaler App-Sperre. Er beseitigt die Versuchung, statt von dir zu verlangen, ihr zu widerstehen.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔨</div>
-          <h3>Die Schmiede</h3>
-          <p>Neu in Version 2.0. Deine Fokus-Sessions schmieden Relikte für deine Werkstatt, und Glut, ein kleiner Flammen-Gefährte, arbeitet neben dir am Amboss. Erledigte Gewohnheiten bringen Funken.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">⚡</div>
-          <h3>2-Min.-Funke</h3>
-          <p>Der Anfang fällt schwer? Starte mit zwei Minuten. Wenn sie um sind, bietet Focusmith dir an, in eine volle Session überzugehen.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔥</div>
-          <h3>Heatmap und Statistik</h3>
-          <p>Sechs Monate Fortschritt auf einen Blick, der Verlauf deiner Konstanz, Fokusstunden und eine Rangliste deiner Gewohnheiten.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">📖</div>
-          <h3>Die Wissenschaft dahinter</h3>
-          <p>15 Artikel über Gewohnheitsbildung, Aufmerksamkeit und Selbstregulation – mit den wissenschaftlichen Originalquellen.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🎁</div>
-          <h3>Kostenlos starten</h3>
-          <p>Ab Version 2.0 sind drei Gewohnheiten, der Fokus-Timer, die Start-Werkstatt und alle 15 Artikel kostenlos. Premium bringt unbegrenzte Gewohnheiten, die App-Sperre, alle Welten und die detaillierten Diagramme, mit einer 7-tägigen kostenlosen Testphase für berechtigte Neukundinnen und Neukunden.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🔐</div>
-          <h3>Privat von Grund auf</h3>
-          <p>Kein Konto, kein Server, kein Tracking. Alles bleibt auf deinem Gerät.</p>
-        </article>
+<div class="band-well">
+  <div class="wrap help" id="help-de">
+    <h2>Hilfe</h2>
+      <div class="help-group">
+        <h3>Gewohnheiten und das Fenster</h3>
+        <div>
+          <details id="new-de"><summary>Was hat sich in Version 3 geändert?</summary><p>Alles, was du hattest, ist noch da: deine Gewohnheiten, dein Verlauf, deine Funken und deine Relikte. Deine bisherigen Tage haben schon bis zu 28 Scheiben zum Leuchten gebracht. Aus „Statistik“ ist das „Tagebuch“ geworden, mit „Lernen“ gleich daneben, und die „Einstellungen“ öffnest du jetzt mit dem Zahnrad in „Heute“ und im „Tagebuch“.</p></details>
+          <details id="pane-de"><summary>Wie bringe ich eine Scheibe zum Leuchten?</summary><p>Hak eine Gewohnheit für heute ab oder fokussiere dich mindestens zwei Minuten lang. Was davon an einem Tag zuerst kommt, bringt die Scheibe dieses Tages zum Leuchten, und sie leuchtet weiter, auch wenn du das Häkchen wieder entfernst. Pro Tag kommt höchstens eine Scheibe dazu.</p></details>
+          <details id="missed-de"><summary>Ich habe einen Tag verpasst. Was habe ich verloren?</summary><p>Im Fenster nichts: Es wartet auf dich. Dein 30-Tage-Konstanzwert sinkt ein wenig, und wenn du nach einem Aussetzer zu einer Gewohnheit zurückkommst, bringt sie doppelt so viele Funken.</p></details>
+          <details id="pause-de"><summary>Wie lege ich eine Pause ein?</summary><p>Öffne eine Gewohnheit und tippe auf „Pausentag hinzufügen“. Das geht für einen Tag oder mehrere, für heute, rückwirkend oder bis zu 90 Tage im Voraus, für diese Gewohnheit oder für alle. Pausentage ändern nichts an deinem Konstanzwert, und die Erinnerungen bleiben still.</p></details>
+          <details id="reminder-de"><summary>Meine Erinnerungen kommen nicht an</summary><p>Prüfe in den Einstellungen deines Geräts, ob Focusmith Mitteilungen senden darf (auf Android heißen sie Benachrichtigungen), und in der Gewohnheit, ob eine Erinnerung eingestellt ist. An Tagen, an denen die Gewohnheit schon erledigt oder pausiert ist, kommt keine Erinnerung.</p></details>
+          <details id="widget-de"><summary>Wie füge ich ein Widget hinzu?</summary><p>Auf iPhone und iPad: Halte einen leeren Bereich des Home-Bildschirms gedrückt, tippe auf „Bearbeiten“, dann auf „Widget hinzufügen“ (mit iOS 17 oben auf „+“) und suche nach Focusmith. Auf Android: Halte einen leeren Bereich des Startbildschirms gedrückt, tippe auf „Widgets“ und suche nach Focusmith.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Sessions und App-Sperre</h3>
+        <div>
+          <details id="blocked-de"><summary>Apps nach einer Session noch gesperrt?</summary><p>Auf Android sowie auf iPhone und iPad ab Focusmith 1.5.1 werden deine Apps entsperrt, wenn die Zeit der Session abgelaufen ist, auch wenn Focusmith geschlossen ist (auf iPhone und iPad hebt die Bildschirmzeit-Erweiterung von Focusmith die Sperren auf). Ist eine App nach einer Session noch gesperrt oder nutzt du auf iPhone oder iPad eine ältere Version, öffne Focusmith, dann wird die Sperre sofort aufgehoben.</p></details>
+          <details id="stop-de"><summary>Wie beende ich eine Session vorzeitig?</summary><p>Sperrt die Session keine Apps, tippe auf „Beenden“. Sperrt sie Apps, tippe auf „Notausgang“, gib dann den angezeigten Satz ein oder warte den 60-Sekunden-Countdown ab und tippe auf „Jetzt entsperren“. In beiden Fällen bleiben die Minuten, die du geschafft hast, in deinem Stück.</p></details>
+          <details id="needed-de"><summary>Welche Apps sollte ich nie sperren?</summary><p>Alle, die du für deine Gesundheit oder Sicherheit brauchen könntest, etwa Apps für Medizingeräte, Glukosemessung, Medikamentenerinnerungen, Notfälle, Navigation oder Fahrdienste sowie Messenger. Der Festungsmodus ist eine Fokushilfe, keine Kindersicherung und kein Sicherheitswerkzeug.</p></details>
+          <details id="short-de"><summary>Warum kann ich in einer kurzen Session keine Apps sperren?</summary><p>Die App-Sperre funktioniert erst ab 15 Minuten. Auf iPhone und iPad ist das die kürzeste Dauer, nach der Apples Bildschirmzeit die Apps von selbst wieder entsperren kann.</p></details>
+        </div>
+      </div>
+      <div class="help-group">
+        <h3>Premium und deine Daten</h3>
+        <div>
+          <details id="cancel-de"><summary>Wie kündige ich Premium?</summary><p>Auf iPhone und iPad: Öffne die App „Einstellungen“, tippe auf deinen Namen und dann auf „Abonnements“. Auf Android: Öffne die Google Play Store-App, tippe auf dein Profilbild, dann auf „Zahlungen und Abos“ und auf „Abos“. Das Löschen der App kündigt kein Abo.</p></details>
+          <details id="restore-de"><summary>Wie stelle ich einen Kauf wieder her?</summary><p>Öffne in Focusmith die „Einstellungen“ und tippe auf „Käufe wiederherstellen“. Dabei musst du mit demselben Apple Account oder Google-Konto angemeldet sein wie beim Kauf.</p></details>
+          <details id="lapse-de"><summary>Was bleibt, wenn Premium endet?</summary><p>Alles, was du geschaffen hast: Gewohnheiten, Fenster, Briefe, Stücke und Outfits. Solange du drei oder mehr Gewohnheiten hast, kannst du keine neue hinzufügen. Die App-Sperre, die übrigen Orte und Werkstätten, die Flammen und Klänge von Premium und die älteren Seiten deines Tagebuchs stehen dir erst mit einem neuen Abo wieder zur Verfügung.</p></details>
+          <details id="move-de"><summary>Kann ich meine Daten auf ein neues Gerät mitnehmen?</summary><p>Deine Daten liegen nur auf deinem Gerät. Wenn du ein neues iPhone oder iPad aus einem Backup des alten einrichtest, kommen die Daten von Focusmith mit. Auf Android gehören sie nicht zur Google-Sicherung, auf einem neuen Smartphone fängst du also meistens von vorn an.</p></details>
+        </div>
+      </div>
+    <div class="contact">
+      <div>
+        <h2>Schreib uns</h2>
+        <p>Fragen, Ideen oder ein Fehler, den du melden möchtest: Ein echter Mensch liest jede Nachricht und versucht, innerhalb von zwei, drei Tagen zu antworten.</p>
+      </div>
+      <p><a class="button" href="mailto:braniapps@gmail.com">E-Mail an den Support</a><span>braniapps@gmail.com</span></p>
     </div>
   </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">So funktioniert die Bewertung</span>
-    <h2 class="sec-title">Vier Stufen, kein Absturz</h2>
-    <div class="levels">
-        <div class="lvl"><div class="nm">Ausgezeichnet</div><div class="rg">ab 90 %</div><div class="un">Konstanz</div></div>
-        <div class="lvl"><div class="nm">Gut</div><div class="rg">70–89 %</div><div class="un">Konstanz</div></div>
-        <div class="lvl"><div class="nm">Im Aufbau</div><div class="rg">50–69 %</div><div class="un">Konstanz</div></div>
-        <div class="lvl"><div class="nm">Am Anfang</div><div class="rg">&lt;50 %</div><div class="un">Konstanz</div></div>
-    </div>
-    <p class="sec-intro" style="margin-top:22px">Dein Wert ist die Zahl der erledigten Tage geteilt durch die berücksichtigten Tage der letzten 30 – Pausentage fallen dabei komplett aus dem Nenner heraus.</p>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <p class="q">Keine Serie, die reißen kann. <em>Kein schlechtes Gewissen, kein Schnickschnack.</em></p>
-    <small>Genau darum geht’s.</small>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Hilfe zum Festungsmodus</span>
-    <h2 class="sec-title">Eine Fokus-Session beenden</h2>
-    <div class="grid">
-        <article class="feature">
-          <div class="badge">🔓</div>
-          <h3>Apps nach einer Session noch gesperrt?</h3>
-          <p>Auf Android sowie auf iPhone und iPad ab Focusmith 1.5.1 werden deine Apps entsperrt, wenn die Zeit der Session abgelaufen ist, auch wenn Focusmith geschlossen ist (auf iPhone und iPad hebt die Bildschirmzeit-Erweiterung von Focusmith die Sperren auf). Ist eine App nach einer Session noch gesperrt oder nutzt du auf iPhone oder iPad eine ältere Version, öffne Focusmith, dann wird die Sperre sofort aufgehoben.</p>
-        </article>
-
-        <article class="feature">
-          <div class="badge">🚪</div>
-          <h3>Musst du früher aufhören?</h3>
-          <p>Tippe während einer Session auf „Notausgang“, gib dann den angezeigten Satz ein oder warte den 60-Sekunden-Countdown ab und tippe auf „Jetzt entsperren“. Die Session endet, und deine Apps werden entsperrt.</p>
-        </article>
-
-        <article class="feature wide">
-          <div class="badge">⚠️</div>
-          <h3>Lass Apps frei, die du brauchen könntest</h3>
-          <p>Sperre keine Apps, die du für deine Gesundheit oder Sicherheit brauchen könntest, etwa Apps für Medizingeräte, Glukosemessung, Medikamentenerinnerungen, Notfälle, Navigation oder Fahrdienste sowie Messenger. Der Festungsmodus ist eine Fokushilfe, keine Kindersicherung und kein Sicherheitswerkzeug.</p>
-        </article>
-    </div>
-  </div>
-</section>
-
-<section class="support">
-  <div class="wrap">
-    <span class="eyebrow">Brauchst du Hilfe?</span>
-    <h2 class="sec-title">Wir helfen dir gern</h2>
-    <p class="sec-intro">Fragen, Feedback oder ein Fehler, den du melden möchtest? Schreib uns – ein echter Mensch liest deine Nachricht.</p>
-    <a class="cta" href="mailto:braniapps@gmail.com">✉️ E-Mail an den Support</a>
-    <p class="respond">braniapps@gmail.com · wir bemühen uns, innerhalb von zwei, drei Tagen zu antworten</p>
-  </div>
-</section>
+</div>
 
 </section>
-
 </main>
 
 <footer>
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <img src="app-icon.png" alt="Focusmith icon">
+        <img src="app-icon.png" width="40" height="40" alt="">
         <div>
           <b>Focusmith</b>
-          <span data-i18n-en="Habit tracker &amp; app blocker" data-i18n-pt="Rastreador de hábitos e bloqueador de apps" data-i18n-es="Seguimiento de hábitos y bloqueo de apps" data-i18n-fr="Suivi d’habitudes et blocage d’apps" data-i18n-it="Tracker di abitudini e blocco delle app" data-i18n-de="Habit-Tracker und App-Sperre">Habit tracker &amp; app blocker</span>
+          <span data-i18n-en="Habit tracker and focus timer" data-i18n-pt="Hábitos e timer de foco" data-i18n-es="Hábitos y temporizador de enfoque" data-i18n-fr="Suivi d’habitudes et minuteur focus" data-i18n-it="Abitudini e timer per concentrarsi" data-i18n-de="Habit-Tracker und Fokus-Timer">Habit tracker and focus timer</span>
         </div>
       </div>
       <nav class="foot-links">
@@ -891,8 +1134,8 @@
       </nav>
     </div>
     <div class="foot-bottom">
-      <span data-i18n-en="&copy; 2026 Focusmith. All rights reserved." data-i18n-pt="&copy; 2026 Focusmith. Todos os direitos reservados." data-i18n-es="&copy; 2026 Focusmith. Todos los derechos reservados." data-i18n-fr="© 2026 Focusmith. Tous droits réservés." data-i18n-it="© 2026 Focusmith. Tutti i diritti riservati." data-i18n-de="© 2026 Focusmith. Alle Rechte vorbehalten.">&copy; 2026 Focusmith. All rights reserved.</span>
-      <span class="privacy-badge" data-i18n-en="🔒 Data Not Collected" data-i18n-pt="🔒 Nenhum dado coletado" data-i18n-es="🔒 No se recopilan datos" data-i18n-fr="🔒 Données non collectées" data-i18n-it="🔒 Nessun dato raccolto" data-i18n-de="🔒 Keine Daten erfasst">&#128274; Data Not Collected</span>
+      <span data-i18n-en="© 2026 Focusmith. All rights reserved." data-i18n-pt="© 2026 Focusmith. Todos os direitos reservados." data-i18n-es="© 2026 Focusmith. Todos los derechos reservados." data-i18n-fr="© 2026 Focusmith. Tous droits réservés." data-i18n-it="© 2026 Focusmith. Tutti i diritti riservati." data-i18n-de="© 2026 Focusmith. Alle Rechte vorbehalten.">© 2026 Focusmith. All rights reserved.</span>
+      <span class="privacy-badge" data-i18n-en="No data collected" data-i18n-pt="Nenhum dado coletado" data-i18n-es="No se recopilan datos" data-i18n-fr="Aucune donnée collectée" data-i18n-it="Nessun dato raccolto" data-i18n-de="Keine Daten erfasst">No data collected</span>
     </div>
   </div>
 </footer>
